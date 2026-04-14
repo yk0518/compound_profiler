@@ -1,0 +1,20 @@
+# 爬虫
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# 化学处理
+rdkit>=2023.9.1
+
+# 数据库
+pymongo==4.6.1
+
+# 数据分析与可视化
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.3
+seaborn==0.13.2
+
+# 工具
+tqdm==4.66.5
+rich==13.8.1
+openpyxl==3.1.2  # Excel 导出

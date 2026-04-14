@@ -1,0 +1,3292 @@
+[
+    {
+        "cid": 7047,
+        "mf": "C9H7N",
+        "smiles": "C1=CC=C2C(=C1)C=CC=N2",
+        "mw": 129.16,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11581936,
+        "mf": "C25H20N4O",
+        "smiles": "CN1C=C(C(=N1)C2=CC=C(C=C2)OCC3=NC4=CC=CC=C4C=C3)C5=CC=NC=C5",
+        "mw": 392.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6731,
+        "mf": "C18H11NO2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C3C(=O)C4=CC=CC=C4C3=O",
+        "mw": 273.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 152261,
+        "mf": "C11H7NO5",
+        "smiles": "C1OC2=C(O1)C=C3C(=C2)C(=O)C(=CN3)C(=O)O",
+        "mw": 233.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 137303,
+        "mf": "C16H23NO",
+        "smiles": "CCCN1CCCC2C1CCC3=C2C=CC=C3O",
+        "mw": 245.36,
+        "source": "pubchem"
+    },
+    {
+        "cid": 105079,
+        "mf": "C11H10N4O",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1NO",
+        "mw": 214.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11816407,
+        "mf": "C13H9NO",
+        "smiles": "C1=CC(=O)C2=C3C(=CC=CN3)C=CC2=C1",
+        "mw": 195.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 130714,
+        "mf": "C14H16N4O",
+        "smiles": "CC(C)(CN1C=NC2=C1C3=CC=CC=C3N=C2N)O",
+        "mw": 256.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135625344,
+        "mf": "C21H21N9O4",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1NC4=NC5=C(N4[C@H]6C[C@@H]([C@H](O6)CO)O)N=C(NC5=O)N",
+        "mw": 463.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135765023,
+        "mf": "C14H11N3O3",
+        "smiles": "CCOC(=O)C1=NC2=NC3=CC=CC=C3C=C2C(=O)N1",
+        "mw": 269.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 146147,
+        "mf": "C11H9N3O",
+        "smiles": "CN1C=NC2=C1C=CC3=C2C(=O)C=CN3",
+        "mw": 199.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 124075,
+        "mf": "C12H11NO4",
+        "smiles": "CN1C(=O)C=C(C2=C1C3=C(C=C2)OCO3)OC",
+        "mw": 233.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 828047,
+        "mf": "C12H10N2O",
+        "smiles": "C1COC(=N1)C2=NC3=CC=CC=C3C=C2",
+        "mw": 198.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 656346,
+        "mf": "C18H17NO4",
+        "smiles": "CCOC1=CC=CC=C1C2CC(=O)NC3=CC4=C(C=C23)OCO4",
+        "mw": 311.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6796,
+        "mf": "C13H9N",
+        "smiles": "C1=CC=C2C(=C1)C=CC3=C2C=CC=N3",
+        "mw": 179.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 115222,
+        "mf": "C11H10N4O",
+        "smiles": "CN1C2=C(C3=C(C=C2)NC(=O)C=C3)N=C1N",
+        "mw": 214.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 161167,
+        "mf": "C15H12N2O2S",
+        "smiles": "C1=CC=C(C=C1)S(=O)(=O)NC2=CC=CC3=C2N=CC=C3",
+        "mw": 284.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 93886,
+        "mf": "C17H19F3N2O",
+        "smiles": "CC1C(C2=C(N1C)C=C3C(=C2)C(=CC(=O)N3C)C(F)(F)F)(C)C",
+        "mw": 324.34,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53462,
+        "mf": "C11H10N4",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1N",
+        "mw": 198.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 82533,
+        "mf": "C16H14N2O2S",
+        "smiles": "CC1=CC=C(C=C1)S(=O)(=O)NC2=CC=CC3=C2N=CC=C3",
+        "mw": 298.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9191,
+        "mf": "C13H9N",
+        "smiles": "C1=CC=C2C(=C1)C=CC3=C2N=CC=C3",
+        "mw": 179.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3034802,
+        "mf": "C11H8N4O2",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1[N+](=O)[O-]",
+        "mw": 228.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 125543,
+        "mf": "C12H10N4O2",
+        "smiles": "CC1=CC2=C(C=CC=N2)C3=C1N(C(=N3)[N+](=O)[O-])C",
+        "mw": 242.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 132643,
+        "mf": "C18H17ClN4O",
+        "smiles": "CC1=CC(=C2C(=N1)C=CC3=C2NN=C3)NC4=CC(=CC=C4)OC.Cl",
+        "mw": 340.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 49836027,
+        "mf": "C35H28F3N5O2",
+        "smiles": "CCC(=O)N1CCN(CC1)C2=C(C=C(C=C2)N3C(=O)C=CC4=CN=C5C=CC(=CC5=C43)C6=CC7=CC=CC=C7N=C6)C(F)(F)F",
+        "mw": 607.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 115105,
+        "mf": "C11H8N6",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1N=[N+]=[N-]",
+        "mw": 224.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 126977,
+        "mf": "C23H26F3N3O2S",
+        "smiles": "CC1=C2C(=C(C=C(C2=NC=C1)NC(C)CSCCN)OC)OC3=CC=CC(=C3)C(F)(F)F",
+        "mw": 465.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 13697986,
+        "mf": "C14H14ClN",
+        "smiles": "C1CCC2=C(C3=CC=CC=C3N=C2CC1)Cl",
+        "mw": 231.72,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5487281,
+        "mf": "C12H11N3O",
+        "smiles": "CC1=C(C2=CC3=C(NC(=O)N3)N=C2C=C1)C",
+        "mw": 213.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11844920,
+        "mf": "C20H16FN3O3S",
+        "smiles": "CC1=NC=CC(=C1)C2=C(C=C3C(=C2OC)N(C4=C(C3=O)C(=O)NS4)C5CC5)F",
+        "mw": 397.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 137331,
+        "mf": "C13H17NO2",
+        "smiles": "C1C[C@@H]2[C@H](CCC3=C2C=C(C=C3O)O)NC1",
+        "mw": 219.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3081211,
+        "mf": "C20H21N3",
+        "smiles": "CC1=C2C(=CC=C1)C3=C(CCN3C4=CC=CC=C4C)C(=N2)NC",
+        "mw": 303.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 151506,
+        "mf": "C10H10N2O2S",
+        "smiles": "CS(=O)(=O)NC1=CC=CC2=C1N=CC=C2",
+        "mw": 222.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 163098,
+        "mf": "C13H7NO2",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C=CC=N3)C(=O)C2=O",
+        "mw": 209.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 865770,
+        "mf": "C14H11NO2S",
+        "smiles": "CC1=C2C=C3C=C(SC3=NC2=C(C=C1)C)C(=O)O",
+        "mw": 257.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 129767,
+        "mf": "C11H10N4O",
+        "smiles": "CN1C2=CC(=C3C(=C2N=C1N)C=CC=N3)O",
+        "mw": 214.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2857838,
+        "mf": "C18H17BrN2O2S",
+        "smiles": "C1C=CC2C1C(NC3=C2C=C(C=C3)S(=O)(=O)N)C4=CC=C(C=C4)Br",
+        "mw": 405.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9860241,
+        "mf": "C15H18N4O",
+        "smiles": "CC1=NC2=C(N1CC(C)(C)O)C3=CC=CC=C3N=C2N",
+        "mw": 270.33,
+        "source": "pubchem"
+    },
+    {
+        "cid": 62274,
+        "mf": "C12H12N4",
+        "smiles": "CC1=CC2=C(C=CC=N2)C3=C1N(C(=N3)N)C",
+        "mw": 212.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 445091,
+        "mf": "C29H24N2O3",
+        "smiles": "CC1(CC=C(C2=C1C=CC(=C2)C(=O)NC3=CC=C(C=C3)C(=O)O)C4=CC5=CC=CC=C5N=C4)C",
+        "mw": 448.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3426979,
+        "mf": "C22H24N2O2",
+        "smiles": "C1CCN(C1)CC2=CC(=C3C=CC=NC3=C2O)COCC4=CC=CC=C4",
+        "mw": 348.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 297284,
+        "mf": "C15H12N2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C3=CC=C(C=C3)N",
+        "mw": 220.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 130793,
+        "mf": "C10H9N3S",
+        "smiles": "C1CC2=C(C3=C1N=CC=C3)N=C(S2)N",
+        "mw": 203.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3036586,
+        "mf": "C17H10ClNNa2O6",
+        "smiles": "CCCC1=C2C(=CC3=C1N=C(C=C3Cl)C(=O)[O-])C(=O)C=C(O2)C(=O)[O-].[Na+].[Na+]",
+        "mw": 405.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53326156,
+        "mf": "C20H12N4O2",
+        "smiles": "C#CC1=CC(=CC=C1)NC2=NC3=C(C=CC(=C3)C(=O)O)C4=CN=CN=C42",
+        "mw": 340.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 72775,
+        "mf": "C14H7ClN2O6",
+        "smiles": "C1=C2C(=O)C=C(NC2=C(C3=C1C(=O)C=C(N3)C(=O)O)Cl)C(=O)O",
+        "mw": 334.67,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10466871,
+        "mf": "C15H15NO2",
+        "smiles": "CC1=CC2=C(C3=C1OC(=C3)C)N(C(=O)C=C2C)C",
+        "mw": 241.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 45139642,
+        "mf": "C19H17NO4",
+        "smiles": "COC1=CC(=CC(=C1OC)OC)C(=O)C2=CC3=C(C=C2)N=CC=C3",
+        "mw": 323.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 24204050,
+        "mf": "C19H20N4",
+        "smiles": "CN(C)CCNC1=NC2=CC=CC=C2C3=C1C4=CC=CC=C4N3",
+        "mw": 304.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 137330,
+        "mf": "C13H17NO2",
+        "smiles": "C1C[C@H]2CC3=C(C[C@@H]2NC1)C=C(C=C3O)O",
+        "mw": 219.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 152422,
+        "mf": "C10H7N",
+        "smiles": "C1=CC=C2C(=C1)C3=CC3=CN2",
+        "mw": 141.17,
+        "source": "pubchem"
+    },
+    {
+        "cid": 164570,
+        "mf": "C11H8N2",
+        "smiles": "C1=CC2=C(C3=C(C=C2)C=CN3)N=C1",
+        "mw": 168.19,
+        "source": "pubchem"
+    },
+    {
+        "cid": 124404,
+        "mf": "C15H9NO3",
+        "smiles": "C1=CC=C2C(=C1)C=C(C(=N2)C=O)C(=O)C3=CC=CO3",
+        "mw": 251.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 126980,
+        "mf": "C23H26F3N3O2S",
+        "smiles": "CC1=C2C(=C(C=C(C2=NC=C1)NCC(C)SCCN)OC)OC3=CC=CC(=C3)C(F)(F)F",
+        "mw": 465.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 13007357,
+        "mf": "C15H18N4O2",
+        "smiles": "CCOCC1=NC2=C(N1CCO)C3=CC=CC=C3N=C2N",
+        "mw": 286.33,
+        "source": "pubchem"
+    },
+    {
+        "cid": 129769,
+        "mf": "C11H10N4O4S",
+        "smiles": "CN1C2=CC(=C3C(=C2N=C1N)C=CC=N3)OS(=O)(=O)O",
+        "mw": 294.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 130197,
+        "mf": "C15H8Cl2FNO",
+        "smiles": "C1=CC2=C(C=CN=C2C(=C1)Cl)OC3=C(C=C(C=C3)F)Cl",
+        "mw": 308.1,
+        "source": "pubchem"
+    },
+    {
+        "cid": 126970,
+        "mf": "C14H16ClNO",
+        "smiles": "CN1[C@H]2CCC3=C([C@@H]2CCC1=O)C=CC(=C3)Cl",
+        "mw": 249.73,
+        "source": "pubchem"
+    },
+    {
+        "cid": 133373,
+        "mf": "C23H23N3O4",
+        "smiles": "C1=CC=C(C=C1)C[C@@H](C(=O)NC2=CC3=C(C=C2)N=CC=C3)NC(=O)CCCC(=O)O",
+        "mw": 405.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 133982,
+        "mf": "C17H14N2",
+        "smiles": "CC1=C2C3=CC=CC=C3N=C2N(C4=CC=CC=C14)C",
+        "mw": 246.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1343219,
+        "mf": "C19H17ClN2OS2",
+        "smiles": "CC1(C2=C(C3=C(N1)C=CC(=C3)Cl)C(=S)N(S2)C4=CC(=CC=C4)OC)C",
+        "mw": 388.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 68264,
+        "mf": "C9H8ClN",
+        "smiles": "C1=CC=C2C(=C1)C=CC=N2.Cl",
+        "mw": 165.62,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10309114,
+        "mf": "C17H23N5O2S",
+        "smiles": "CCC1=NC2=C(N1CCCCNS(=O)(=O)C)C3=CC=CC=C3N=C2N",
+        "mw": 361.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10925285,
+        "mf": "C22H15N3",
+        "smiles": "C1=CC=C(C=C1)C2=NN(C3=NC4=CC=CC=C4C=C23)C5=CC=CC=C5",
+        "mw": 321.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11966289,
+        "mf": "C10H7N3",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C=N2)NC=N3",
+        "mw": 169.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 17758574,
+        "mf": "C21H15BrClFN6",
+        "smiles": "CN1C=C(N=C1)CNC2=CC3=C(C(=CN=C3C(=C2)Br)C#N)NC4=CC(=C(C=C4)F)Cl",
+        "mw": 485.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5200242,
+        "mf": "C9H10N2O",
+        "smiles": "C1CC(=O)NC2=C1C=CC(=C2)N",
+        "mw": 162.19,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12554753,
+        "mf": "C10H7F3N2",
+        "smiles": "C1=CC=C2C(=C1)C(=CC(=N2)C(F)(F)F)N",
+        "mw": 212.17,
+        "source": "pubchem"
+    },
+    {
+        "cid": 74369056,
+        "mf": "C26H31N5O2",
+        "smiles": "CN(C)CCCON=C1C2=C(C=CC(=C2)OC)C3=C1C4=CC=CC=C4N=C3N5CCNCC5",
+        "mw": 445.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 125957,
+        "mf": "C13H15F3N2",
+        "smiles": "C1CC2=C(C=C(C=C2)C(F)(F)F)N3C1CNCC3",
+        "mw": 256.269,
+        "source": "pubchem"
+    },
+    {
+        "cid": 127342,
+        "mf": "C14H10N2O",
+        "smiles": "C1=CC(=CN=C1)C2=CC3=C(C=C2)C=CC(=O)N3",
+        "mw": 222.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 132389,
+        "mf": "C10H7N3S",
+        "smiles": "C1=CC2=C(C=CC3=C2N=C(S3)N)N=C1",
+        "mw": 201.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 134386,
+        "mf": "C15H21NO2",
+        "smiles": "CCN1CCCC2C1=CC3C=CC(=C(C3C2)O)O",
+        "mw": 247.33,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3035934,
+        "mf": "C17H18N4O6",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1N[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O",
+        "mw": 374.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3052782,
+        "mf": "C15H15NO2",
+        "smiles": "CC1=CC2=C(C3=C1OC(=C3C)C)NC(=O)C=C2C",
+        "mw": 241.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 56965336,
+        "mf": "C24H17ClF3NO2",
+        "smiles": "CC1=C(NC2=C(C1=O)C=CC(=C2)Cl)C3=CC=C(C=C3)CC4=CC=C(C=C4)OC(F)(F)F",
+        "mw": 443.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 193063,
+        "mf": "C17H23N5",
+        "smiles": "CC1=NN(C2=NC3=CC=CC=C3C(=C12)NCCCN(C)C)C",
+        "mw": 297.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 80479,
+        "mf": "C10H9NO",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)CO",
+        "mw": 159.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9819356,
+        "mf": "C21H15N3O2",
+        "smiles": "C1=CC(=CC(=C1)[N+](=O)[O-])C2=C3C(=CC(=C2)CC4=CC=NC=C4)C=CC=N3",
+        "mw": 341.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 49779959,
+        "mf": "C22H16F3N5O2",
+        "smiles": "C1CC1NC2=NC=C3C4=C(C=C(C=C4)C(=O)O)N=C(C3=N2)NC5=CC=CC(=C5)C(F)(F)F",
+        "mw": 439.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 54376,
+        "mf": "C17H12N2O",
+        "smiles": "CNC1=C2C(=NC3=CC=CC=C31)C4=CC=CC=C4C2=O",
+        "mw": 260.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46849512,
+        "mf": "C36H32FN7O5",
+        "smiles": "C1=CC=C2C(=C1)C(=CC(=N2)NC(=O)C3=CC(=CC(=N3)C(=O)NC4=NC5=CC=CC=C5C(=C4)OCCN)OCC6=CC=C(C=C6)F)OCCN",
+        "mw": 661.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3693729,
+        "mf": "C23H23N3O2",
+        "smiles": "CCCCN1C=C(C(C2=CC=CC=C21)C[N+](=O)[O-])C3=NC4=CC=CC=C4C=C3",
+        "mw": 373.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 192494,
+        "mf": "C23H24N2O4",
+        "smiles": "CCOC(=O)CCC(=O)C1=CN=C2C(=C1NC3=CC=CC=C3C)C=CC=C2OC",
+        "mw": 392.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 404353,
+        "mf": "C19H14N2O2",
+        "smiles": "CC(=O)C1=CC=C(C=C1)NC2=C3C=COC3=NC4=CC=CC=C42",
+        "mw": 302.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 13244322,
+        "mf": "C12H11N3",
+        "smiles": "CC1=NN(C2=NC3=CC=CC=C3C=C12)C",
+        "mw": 197.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 16654644,
+        "mf": "C16H13BrN2O3S",
+        "smiles": "COC1=C(C=C(C=C1)Br)S(=O)(=O)NC2=CC3=CC=CC=C3N=C2",
+        "mw": 393.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 44422,
+        "mf": "C19H18ClN3O",
+        "smiles": "CN(C)CCN1C2=CC=CC=C2C3=C(C1=O)NC4=C3C=C(C=C4)Cl",
+        "mw": 339.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11515763,
+        "mf": "C21H22N4O",
+        "smiles": "C1CN(CCN1CC2=NC3=CC=CC=C3C=C2)C(=O)NC4=CC=CC=C4",
+        "mw": 346.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 24857833,
+        "mf": "C23H19F3N2O3",
+        "smiles": "CC1=C2C(=C(C=C(C2=NC=C1)NCC3=CC=CO3)OC)OC4=CC=CC(=C4)C(F)(F)F",
+        "mw": 428.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 172052400,
+        "mf": "C12H11NO",
+        "smiles": "C1CC2=C(C3=CC=CC=C3N=C2)OC1",
+        "mw": 185.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 44195347,
+        "mf": "C11H8N2O",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C(=O)N2)NC=C3",
+        "mw": 184.19,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12968471,
+        "mf": "C15H15NO3",
+        "smiles": "CC1(C=CC2=C(O1)C3=C(C=CC=C3OC)NC2=O)C",
+        "mw": 257.279,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5487699,
+        "mf": "C26H29N5O5",
+        "smiles": "C[C@@H](C(=O)N([C@@H](C)C(=O)NC1=CC2=C(C=C1)N=CC=C2)C(=O)[C@H](C)NC(=O)OCC3=CC=CC=C3)N",
+        "mw": 491.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46871765,
+        "mf": "C26H21N5O",
+        "smiles": "CC1=NC(=CC=C1)C2=C(N=C(N2)CC3=CC(=CC=C3)C(=O)N)C4=CC5=C(C=C4)N=CC=C5",
+        "mw": 419.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 85842256,
+        "mf": "C18H16N2O4S",
+        "smiles": "C1=CC=C2C(=C1)C=CC=N2.C1=CC=C2C(=C1)C=CC=N2.OS(=O)(=O)O",
+        "mw": 356.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 195157,
+        "mf": "C13H21Cl2N3S",
+        "smiles": "CCCN1CCC=C2[C@@H]1CCC3=C2N=C(S3)N.Cl.Cl",
+        "mw": 322.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9887257,
+        "mf": "C22H25ClN2O3",
+        "smiles": "CCCC(=O)C1=CN=C2C(=C1NC3=CC=CC=C3C)C=CC=C2OCCO.Cl",
+        "mw": 400.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9876323,
+        "mf": "C56H62N6O8",
+        "smiles": "COC1=C2C(=NC3=CC=CC=C31)CN(C2=O)CCC4CCN(CC4)CC5=CC=CC=C5.COC1=C2C(=NC3=CC=CC=C31)CN(C2=O)CCC4CCN(CC4)CC5=CC=CC=C5.C(=C/C(=O)O)\\\\C(=O)O",
+        "mw": 947.1,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12395209,
+        "mf": "C10H6Cl3N",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C(Cl)(Cl)Cl",
+        "mw": 246.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9906282,
+        "mf": "C23H25NO2",
+        "smiles": "CC1=CC(NC2=C1C3=C(C=C2)C4=C(C=CC=C4OC)OC3CC=C)(C)C",
+        "mw": 347.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46197129,
+        "mf": "C23H24N2O4",
+        "smiles": "COCCOC1=CC2=C(C=CN=C2C=C1OCCOC)NC3=CC=CC(=C3)C#C",
+        "mw": 392.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 146681489,
+        "mf": "C12H11NO4",
+        "smiles": "CC1=CC2=C(C=C1C)NC(=C(C2=O)O)C(=O)O",
+        "mw": 233.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 346479,
+        "mf": "C10H9N3",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C=NN",
+        "mw": 171.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2931238,
+        "mf": "C17H16N2O4S",
+        "smiles": "COC1=CC(=C(C=C1)OC)S(=O)(=O)NC2=CC3=CC=CC=C3N=C2",
+        "mw": 344.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 136335673,
+        "mf": "C23H23N3O3",
+        "smiles": "COC1=CC2=C(C=C1)C3=C(C2=NOCCN4CCCC4)C5=CC=CC=C5NC3=O",
+        "mw": 389.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 137649792,
+        "mf": "C27H25BrN2O3",
+        "smiles": "CCOC(=O)C1=C(OC2=NC3=C(CCCC3)C(=C2C1C4=CC(=CC=C4)Br)N)C5=CC=CC=C5",
+        "mw": 505.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12004142,
+        "mf": "C28H30FN5O",
+        "smiles": "COC1=CC(=C2C(=C1)C=CC=N2)N3CCN(CC3)C4CCN(CC4)C5=C6C(=C(C=C5)F)C=CC=N6",
+        "mw": 471.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 67484,
+        "mf": "C15H10N2",
+        "smiles": "C1=CC=C2C(=C1)C=C3C4=CC=CC=C4NC3=N2",
+        "mw": 218.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6434486,
+        "mf": "C21H23N3O4",
+        "smiles": "CCN(CC)CCOC1=CC=CC2=C1N=C(C=C2)/C=C/C3=CC=C(O3)[N+](=O)[O-]",
+        "mw": 381.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4625862,
+        "mf": "C11H7NOS",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C(=O)N2)SC=C3",
+        "mw": 201.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 182334,
+        "mf": "C16H15N3O2S",
+        "smiles": "C1=CC=C2C(=C1)C=C(C=N2)CNC3=CC=C(C=C3)S(=O)(=O)N",
+        "mw": 313.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 194806,
+        "mf": "C16H23NO",
+        "smiles": "CCCN1CCC[C@@H]2[C@H]1CCC3=C2C(=CC=C3)O",
+        "mw": 245.36,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10063146,
+        "mf": "C20H12N2O",
+        "smiles": "C1=CC=C(C=C1)C(=O)C2=CC(=C3N2C4=CC=CC=C4C=C3)C#N",
+        "mw": 296.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10248318,
+        "mf": "C20H13F3N4",
+        "smiles": "C1=CC2=C(C=C(C=C2)NC3=NC=NC(=C3)C4=CC=C(C=C4)C(F)(F)F)N=C1",
+        "mw": 366.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5249564,
+        "mf": "C15H9BrFNO",
+        "smiles": "C1=CC=C2C(=C1)C(=O)C(=C(N2)C3=CC=C(C=C3)F)Br",
+        "mw": 318.14,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2817404,
+        "mf": "C17H15NO2",
+        "smiles": "COC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C=C2)OC",
+        "mw": 265.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3753329,
+        "mf": "C10H8N2O",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)C(=O)N",
+        "mw": 172.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 66557780,
+        "mf": "C18H23N3O3",
+        "smiles": "CCN1CCCC1CC2=C(C(=O)C3=C(N2)C=C(C=C3)OC)C(=O)N",
+        "mw": 329.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 71770165,
+        "mf": "C18H15NO5",
+        "smiles": "COC1=CC(=C(C=C1)C2=CC(=O)NC3=CC4=C(C=C23)OCO4)OC",
+        "mw": 325.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 15526591,
+        "mf": "C15H9BrClNO",
+        "smiles": "C1=CC=C2C(=C1)C(=O)C(=C(N2)C3=CC=C(C=C3)Cl)Br",
+        "mw": 334.59,
+        "source": "pubchem"
+    },
+    {
+        "cid": 102220795,
+        "mf": "C24H20N4O3",
+        "smiles": "C1=CC=C(C(=C1)C(=O)NCC2=CC=CC=N2)OCC(=O)NC3=CC=CC4=C3N=CC=C4",
+        "mw": 412.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11321198,
+        "mf": "C10H7N3",
+        "smiles": "C1=CC=C2C(=C1)C=C3C=NNC3=N2",
+        "mw": 169.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 88316851,
+        "mf": "C11H6N2O",
+        "smiles": "C1=CC2=C3C(=CC=N3)C(=O)N=C2C=C1",
+        "mw": 182.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9881645,
+        "mf": "C13H9ClN2O2",
+        "smiles": "CC1=CNC2=C1C(=NC3=C2C=CC(=C3)Cl)C(=O)O",
+        "mw": 260.67,
+        "source": "pubchem"
+    },
+    {
+        "cid": 54765250,
+        "mf": "C15H11FN2O2",
+        "smiles": "C1=CC=C2C(=C1)C(=O)C(C(=O)N2)(C3=CC=C(C=C3)F)N",
+        "mw": 270.26,
+        "source": "pubchem"
+    },
+    {
+        "cid": 67192496,
+        "mf": "C13H17N",
+        "smiles": "C1CC2=C3C=CC=CC3CCC2NC1",
+        "mw": 187.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 25034209,
+        "mf": "C20H15Cl2FN4O",
+        "smiles": "C1=CC(=C(C=C1F)Cl)C2=NOC(=N2)CCCNC3=CN=C4C=CC(=CC4=C3)Cl",
+        "mw": 417.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12450019,
+        "mf": "C12H9NO",
+        "smiles": "CC1=C2C=COC2=NC3=CC=CC=C13",
+        "mw": 183.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 132556889,
+        "mf": "C22H14BrN3",
+        "smiles": "C1=CC=C(C=C1)N2C=NC3=C2C4=CC=CC=C4N=C3C5=CC=CC=C5Br",
+        "mw": 400.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 71575244,
+        "mf": "C18H13FN4OS",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C3=NN(C(=S)O3)CNC4=CC=CC=C4F",
+        "mw": 352.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 71575360,
+        "mf": "C18H13ClN4OS",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C3=NN(C(=S)O3)CNC4=CC=C(C=C4)Cl",
+        "mw": 368.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 668053,
+        "mf": "C19H18N2",
+        "smiles": "CN(C)C1=CC=C(C=C1)/C=C/C2=CC=NC3=CC=CC=C23",
+        "mw": 274.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 52982946,
+        "mf": "C18H26N2O2",
+        "smiles": "CC(C)(C)OC(=O)N1CCC2(CC1)CC3=CC=CC=C3NC2",
+        "mw": 302.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46897064,
+        "mf": "C37H30BrFNP",
+        "smiles": "C1CC1C2=NC3=CC=CC=C3C(=C2C[P+](C4=CC=CC=C4)(C5=CC=CC=C5)C6=CC=CC=C6)C7=CC=C(C=C7)F.[Br-]",
+        "mw": 618.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11610553,
+        "mf": "C24H18N4O",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)COC3=CC=C(C=C3)C4=C(C=NN4)C5=CC=NC=C5",
+        "mw": 378.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 57336745,
+        "mf": "C32H29F3N6O6",
+        "smiles": "CN1C2=CN=C3C=CC(=CC3=C2N(C1=O)C4=CC(=C(C=C4)N5CCNCC5)C(F)(F)F)C6=CN=C(C=C6)OC.C(=C\\\\C(=O)O)\\\\C(=O)O",
+        "mw": 650.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3083823,
+        "mf": "C10H9Cl2N",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)CCl.Cl",
+        "mw": 214.09,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11831572,
+        "mf": "C14H15N3O",
+        "smiles": "CC(C)CN1C=NC2=C1C3=CC=CC=C3[N+](=C2)[O-]",
+        "mw": 241.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 100812,
+        "mf": "C17H13N3O2",
+        "smiles": "COC1=CC=C(C=C1)N2C(=O)C3=C(N2)C4=CC=CC=C4N=C3",
+        "mw": 291.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 150583,
+        "mf": "C13H11NO2",
+        "smiles": "C1=CC2=C(C3=C(C=C2)[C@@H]([C@H](C=C3)O)O)N=C1",
+        "mw": 213.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4293674,
+        "mf": "C40H36N4O4",
+        "smiles": "CCOC1=CC=CC(=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)N4CCN(CC4)C(=O)C5=CC(=NC6=CC=CC=C65)C7=CC(=CC=C7)OCC",
+        "mw": 636.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135413532,
+        "mf": "C20H21Cl2N3O2",
+        "smiles": "CN(C)CCNC1=NC2=C(C=CC(=C2)O)C3=C1C(=O)C4=CC=CC=C43.Cl.Cl",
+        "mw": 406.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4350705,
+        "mf": "C17H20N2O4",
+        "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=NC2=CC=CC=C12)C(=O)O",
+        "mw": 316.35,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135398510,
+        "mf": "C21H21FN6O",
+        "smiles": "CN1CCN(CC1)C2=CC3=C(C=C2)N=C(N3)C4=C(C5=C(C=CC=C5F)NC4=O)N",
+        "mw": 392.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46911863,
+        "mf": "C19H13F2N7",
+        "smiles": "CN1C=C(C=N1)C2=NN3C(=NN=C3C(C4=CC5=C(C=C4)N=CC=C5)(F)F)C=C2",
+        "mw": 377.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11044384,
+        "mf": "C14H13N3O4",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C(=O)N[C@@H](CC(=O)N)C(=O)O",
+        "mw": 287.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11530884,
+        "mf": "C18H16BrNO3",
+        "smiles": "C1=CC=C(C=C1)COC2=C3C(=C(C=C2)[C@H](CBr)O)C=CC(=O)N3",
+        "mw": 374.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 17754438,
+        "mf": "C19H16N8O",
+        "smiles": "C1=CC2=C(C=CC(=C2)CN3C4=NC(=CN=C4N=N3)C5=CN(N=C5)CCO)N=C1",
+        "mw": 372.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 15606253,
+        "mf": "C24H30BrNO3Si",
+        "smiles": "CC(C)(C)[Si](C)(C)O[C@@H](CBr)C1=C2C=CC(=O)NC2=C(C=C1)OCC3=CC=CC=C3",
+        "mw": 488.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 154685,
+        "mf": "C11H10N4",
+        "smiles": "CN1C2=CC3=CC=CC=C3N=C2N=C1N",
+        "mw": 198.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 158020385,
+        "mf": "C43H24BrCl5F12N4",
+        "smiles": "CC1=CC2=C(C=C1)N=C(C=C2Cl)C(F)(F)F.CC1=CC(=C2C(=C1)C(=CC(=N2)C(F)(F)F)Cl)C.C1=CC2=C(C(=C1)Cl)N=C(C=C2Cl)C(F)(F)F.C1=CC2=C(C=C1Br)C(=CC(=N2)C(F)(F)F)Cl",
+        "mw": 1081.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4335491,
+        "mf": "C30H29NO6S3",
+        "smiles": "CCOC(=O)C1=CC2(C3=C(S1)C(N(C4=C3C=C(C=C4)OC)C(=O)C5=CC=CC=C5)(C)C)SC=C(S2)C(=O)OCC",
+        "mw": 595.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4373117,
+        "mf": "C46H48N4O6",
+        "smiles": "CC1(CC(CC(C1)(C)CNC(=O)C2=CC(=NC3=CC=CC=C32)C4=CC(=C(C=C4)OC)OC)NC(=O)C5=CC(=NC6=CC=CC=C65)C7=CC(=C(C=C7)OC)OC)C",
+        "mw": 752.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4300623,
+        "mf": "C17H16ClNO3",
+        "smiles": "CC(=O)N1C(C2CCOC2C3=C1C=CC(=C3)Cl)C4=CC=CO4",
+        "mw": 317.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5934461,
+        "mf": "C20H14N2",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)/C=C/C3=CC=NC4=CC=CC=C34",
+        "mw": 282.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5376617,
+        "mf": "C17H12N2O2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)/C=C/C3=CC(=CC=C3)[N+](=O)[O-]",
+        "mw": 276.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6619798,
+        "mf": "C21H17N5O2",
+        "smiles": "COC1=CC2=NC3=C(C=C2C=C1)C(=NN3C(=O)CC4=CNC5=CC=CC=C54)N",
+        "mw": 371.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 17750659,
+        "mf": "C15H18BNO2",
+        "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC=NC3=CC=CC=C23",
+        "mw": 255.12,
+        "source": "pubchem"
+    },
+    {
+        "cid": 145946055,
+        "mf": "C82H44N16O34S8-8",
+        "smiles": "CC(=O)NC1=CC=CC2=C1N=C(C=C2S(=O)(=O)[O-])C(=O)NC3=CC=CC4=C3N=C(C=C4S(=O)(=O)[O-])C(=O)NC5=CC=CC6=C5N=C(C=C6S(=O)(=O)[O-])C(=O)NC7=CC=CC8=C7N=C(C=C8S(=O)(=O)[O-])C(=O)NC9=CC=CC1=C9N=C(C=C1S(=O)(=O)[O-])C(=O)NC1=CC=CC2=C1N=C(C=C2S(=O)(=O)[O-])C(=O)NC1=CC=CC2=C1N=C(C=C2S(=O)(=O)[O-])C(=O)NC1=CC=CC2=C1N=C(C=C2S(=O)(=O)[O-])C(=O)O",
+        "mw": 2053.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1212523,
+        "mf": "C19H17NO3S3",
+        "smiles": "CCOC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)C4=CC=CO4",
+        "mw": 403.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3243517,
+        "mf": "C20H23N3O2S",
+        "smiles": "C1CN(CCN1CCO)C(C2=C(C3=C(C=CC=N3)C=C2)O)C4=CC=CS4",
+        "mw": 369.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 149113,
+        "mf": "C12H12N4",
+        "smiles": "CNC1=NC2=C(N1C)C3=C(C=C2)N=CC=C3",
+        "mw": 212.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 149553,
+        "mf": "C10H8N4",
+        "smiles": "C1=CC2=C(C=CC3=C2N=C(N3)N)N=C1",
+        "mw": 184.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 93535,
+        "mf": "C13H14N4",
+        "smiles": "CN1C2=C(C3=C(C=C2)N=CC=C3)N=C1N(C)C",
+        "mw": 226.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 108030,
+        "mf": "C16H10ClN3O",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C=N2)C(=O)N(N3)C4=CC=C(C=C4)Cl",
+        "mw": 295.72,
+        "source": "pubchem"
+    },
+    {
+        "cid": 174665,
+        "mf": "C13H11NO2",
+        "smiles": "C1=CC2=C(C=CC3=C2[C@@H]([C@H](C=C3)O)O)N=C1",
+        "mw": 213.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135400873,
+        "mf": "C18H13N3OS2",
+        "smiles": "C1=CC2=C(C=CC(=C2)/C=C\\\\3/C(=O)NC(=NCC4=CC=CS4)S3)N=C1",
+        "mw": 351.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135742173,
+        "mf": "C20H11NNa2O6S",
+        "smiles": "C1=CC=C(C(=C1)C2=NC3=C(C4=C(C=C3)C=C(C=C4)S(=O)(=O)[O-])C(=C2)C(=O)O)[O-].[Na+].[Na+]",
+        "mw": 439.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135510260,
+        "mf": "C20H15NO3",
+        "smiles": "C\\\\1CC2=C(C3=CC=CC=C3N=C2/C1=C/C4=CC=C(C=C4)O)C(=O)O",
+        "mw": 317.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10744,
+        "mf": "C9H9NO4S",
+        "smiles": "C1=CC=C2C(=C1)C=CC=N2.OS(=O)(=O)O",
+        "mw": 227.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9410,
+        "mf": "C17H18ClNO2",
+        "smiles": "CN1CCC2=C3[C@H]1CC4=C(C3=CC=C2)C(=C(C=C4)O)O.Cl",
+        "mw": 303.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 44592366,
+        "mf": "C17H23N5O",
+        "smiles": "CCNCC1=NC2=C(N1CC(C)(C)O)C3=CC=CC=C3N=C2N",
+        "mw": 313.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1207175,
+        "mf": "C22H19N3OS",
+        "smiles": "CC1=C2C(=CC=C1)C=C3C(=C(SC3=N2)C(=O)N4CCCC5=CC=CC=C54)N",
+        "mw": 373.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 149114,
+        "mf": "C13H14N4",
+        "smiles": "CN1C2=C(C=CC3=C2C=CC=N3)N=C1N(C)C",
+        "mw": 226.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1246657,
+        "mf": "C23H22N2",
+        "smiles": "CC1=CC2=C(C=C1)C(=NC3CCCCC3)C4=CC5=CC=CC=C5N=C42",
+        "mw": 326.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 824579,
+        "mf": "C13H10ClNO4",
+        "smiles": "CCOC(=O)C1=C(C2=CC3=C(C=C2N=C1)OCO3)Cl",
+        "mw": 279.67,
+        "source": "pubchem"
+    },
+    {
+        "cid": 182785,
+        "mf": "C22H21N3",
+        "smiles": "CC(C)NC1=CC=C(C=C1)NC2=CC=NC3=CC4=CC=CC=C4C=C23",
+        "mw": 327.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10469233,
+        "mf": "C18H14N4",
+        "smiles": "CC1=NC(=CC=C1)C2=C(C=NN2)C3=CC=NC4=CC=CC=C34",
+        "mw": 286.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2857782,
+        "mf": "C19H14N2O3",
+        "smiles": "C1C(C2=C(C=CC3=CC=CC=C32)NC1=O)C4=CC(=CC=C4)[N+](=O)[O-]",
+        "mw": 318.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2870276,
+        "mf": "C18H16N2O2S",
+        "smiles": "C1CC2=CC=CC=C2N(C1)S(=O)(=O)C3=CC=CC4=C3N=CC=C4",
+        "mw": 324.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12399906,
+        "mf": "C10H7NO3",
+        "smiles": "C1OC2=C(O1)C=C3C(=C2)C(=O)C=CN3",
+        "mw": 189.17,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12417418,
+        "mf": "C10H8BrN",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)CBr",
+        "mw": 222.08,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135408526,
+        "mf": "C17H13NO",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)/C=C/C3=CC=C(C=C3)O",
+        "mw": 247.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 59859645,
+        "mf": "C27H22N2O4",
+        "smiles": "C1=CC=C2C(=C1)C=C(C=N2)C[C@@H](C(=O)O)NC(=O)OCC3C4=CC=CC=C4C5=CC=CC=C35",
+        "mw": 438.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 86277107,
+        "mf": "C13H16FNO",
+        "smiles": "C1COCCC12CC3=C(C=CC(=C3)F)NC2",
+        "mw": 221.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135685211,
+        "mf": "C19H14N4O4S",
+        "smiles": "C1=CC2=C(C(=C1)N/N=C/C3=NC4=C(C=CC(=C4C=C3)S(=O)(=O)O)O)N=CC=C2",
+        "mw": 394.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1066,
+        "mf": "C7H5NO4",
+        "smiles": "C1=CC(=C(N=C1)C(=O)O)C(=O)O",
+        "mw": 167.12,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3350,
+        "mf": "C23H36N2O2",
+        "smiles": "CC12CCC3C(C1CCC2C(=O)NC(C)(C)C)CCC4C3(C=CC(=O)N4)C",
+        "mw": 372.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4367097,
+        "mf": "C36H37NO9S3",
+        "smiles": "CC1=C2C(=CC=C1)C3=C(C(N2C(=O)C4=CC=C(C=C4)C(C)(C)C)(C)C)SC(=C(C35SC(=C(S5)C(=O)OC)C(=O)OC)C(=O)OC)C(=O)OC",
+        "mw": 723.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4340448,
+        "mf": "C39H36N4O2",
+        "smiles": "CC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCC(C)NC(=O)C4=CC(=NC5=CC=CC=C54)C6=CC(=C(C=C6)C)C)C",
+        "mw": 592.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4375313,
+        "mf": "C14H17N3",
+        "smiles": "C1CN(CCN1)CC2=NC3=CC=CC=C3C=C2",
+        "mw": 227.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4304107,
+        "mf": "C22H19N5S2",
+        "smiles": "CC1CCC2=C(C1)SC3=C2C(=NC=N3)SC4=NN=C5N4C6=CC=CC=C6C(=C5)C",
+        "mw": 417.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4299214,
+        "mf": "C19H14N4O3S",
+        "smiles": "C1=CC2=C(C(=C(C=C2)C(C3=CC=C(C=C3)[N+](=O)[O-])NC4=NC=CS4)O)N=C1",
+        "mw": 378.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4312992,
+        "mf": "C31H26N2O4S3",
+        "smiles": "CCOC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)C(CC4=CC=CC=C4)N5C(=O)C6=CC=CC=C6C5=O",
+        "mw": 586.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2835222,
+        "mf": "C25H25NO8S3",
+        "smiles": "CC1=CC2=C(C=C1)NC(C3=C2C4(C(=C(S3)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)(C)C",
+        "mw": 563.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2835246,
+        "mf": "C25H25NO9S3",
+        "smiles": "CC1(C2=C(C3=C(N1)C=C(C=C3)OC)C4(C(=C(S2)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)C",
+        "mw": 579.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4348333,
+        "mf": "C38H30N4O4",
+        "smiles": "CC1=CC=C(O1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCC4=CC(=CC=C4)CNC(=O)C5=CC(=NC6=CC=CC=C65)C7=CC=C(O7)C",
+        "mw": 606.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4322147,
+        "mf": "C13H9ClF3NO2",
+        "smiles": "CCOC(=O)C1=CN=C2C=CC(=CC2=C1Cl)C(F)(F)F",
+        "mw": 303.66,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4321646,
+        "mf": "C41H40N4O2",
+        "smiles": "CC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCC(C)(C)CNC(=O)C4=CC(=NC5=CC=CC=C54)C6=CC(=C(C=C6)C)C)C",
+        "mw": 620.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4328187,
+        "mf": "C16H12ClNO2S",
+        "smiles": "CCC1=CC=C(S1)C2=NC3=C(C=C(C=C3)Cl)C(=C2)C(=O)O",
+        "mw": 317.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6622696,
+        "mf": "C24H23ClN2O4S",
+        "smiles": "CCN(C1=C(C=CC(=C1)Cl)OC)C(=O)C2=CC3=C(C=C2)C(=C4CCCC4=N3)SCC(=O)O",
+        "mw": 471.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6625180,
+        "mf": "C25H25N3O4",
+        "smiles": "CC1=C(C=C(C=C1)C(=O)C2=C(C3=CC4=C(C=C3N=C2)OCO4)N5CCC(CC5)C(=O)N)C",
+        "mw": 431.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6622730,
+        "mf": "C20H24N2O3S",
+        "smiles": "CC(C)CCNC(=O)C1=CC2=C(C=C1)C(=C3CCCC3=N2)SCC(=O)O",
+        "mw": 372.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 15079229,
+        "mf": "C10H10N2",
+        "smiles": "C1=CC2=C(C(=C1)CN)N=CC=C2",
+        "mw": 158.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46735352,
+        "mf": "C35H30N2O2",
+        "smiles": "COC1=C(C=C(C=C1)CCC2=CC=NC3=CC=CC=C23)OC4=CC=C(C=C4)CCC5=CC=NC6=CC=CC=C56",
+        "mw": 510.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 42609570,
+        "mf": "C21H17BrN4O",
+        "smiles": "CC(C)(C#N)C1=CC=C(C=C1)N2C3=C4C=C(C=CC4=NC=C3N(C2=O)C)Br",
+        "mw": 421.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 45595250,
+        "mf": "C10H12Cl2N2",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)CN.Cl.Cl",
+        "mw": 231.12,
+        "source": "pubchem"
+    },
+    {
+        "cid": 45792497,
+        "mf": "C10H12Cl2N2",
+        "smiles": "C1=CC=C2C(=C1)C=C(C=N2)CN.Cl.Cl",
+        "mw": 231.12,
+        "source": "pubchem"
+    },
+    {
+        "cid": 168009888,
+        "mf": "C74H100N4O12S4",
+        "smiles": "CC1CC(NC2=C1C=CC=C2C(=O)CCC=CS(=O)(=O)C)(C)C.CC1CC(NC2=C1C=CC=C2C(=O)CC(C)C=CS(=O)(=O)C)(C)C.CC1=CC(NC2=C1C=CC=C2C(=O)CCC=CS(=O)(=O)C)(C)C.CC1=CC(NC2=C1C=CC=C2C(=O)CC(C)C=CS(=O)(=O)C)(C)C",
+        "mw": 1365.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10380740,
+        "mf": "C14H11F2NO3S",
+        "smiles": "CCOC(=O)C1=C2N(C(S2)C)C3=CC(=C(C=C3C1=O)F)F",
+        "mw": 311.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 163897,
+        "mf": "C16H14N2O3",
+        "smiles": "COC1=CC(=O)C2=C3C(=CN=C2C1=O)C4=C(N3)CCCC4",
+        "mw": 282.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2883356,
+        "mf": "C22H18N2O5",
+        "smiles": "CC1(CC2=C(C(C3=C(N2)C4=CC=CC=C4C3=O)C5=CC=C(O5)[N+](=O)[O-])C(=O)C1)C",
+        "mw": 390.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2882119,
+        "mf": "C24H20ClNO",
+        "smiles": "CC(=O)N1C(C2CC=CC2C3=C1C=CC(=C3)Cl)C4=CC=CC5=CC=CC=C54",
+        "mw": 373.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2869595,
+        "mf": "C18H17N3OS4",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)CSC4=NC=CN4C)C(=S)SS2)C",
+        "mw": 419.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2863926,
+        "mf": "C29H22N2O3S3",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)C(CC4=CC=CC=C4)N5C(=O)C6=CC=CC=C6C5=O)C(=S)SS2)C",
+        "mw": 542.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3476986,
+        "mf": "C18H16N2O2",
+        "smiles": "CC1=CC2=C(C=C1)N=C3C(C2=O)(CCN3C4=CC=CC=C4)O",
+        "mw": 292.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135403669,
+        "mf": "C27H27N3O3S",
+        "smiles": "CC1(CC2=C(C(C3=C(N2)N=C(NC3=O)SCC4=CC=CC=C4)C5=CC=C(C=C5)OC)C(=O)C1)C",
+        "mw": 473.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 58730922,
+        "mf": "C32H38N4O4",
+        "smiles": "CCC1=C2CN3C(=CC(=C(C3=O)C)C(=O)CC)C2=NC4=C1C=C(C=C4)OC(=O)N5CCC(CC5)N6CCCCC6",
+        "mw": 542.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 67317662,
+        "mf": "C14H17ClN2O",
+        "smiles": "C1CNCCC1C2=CC3=CC=CC=C3NC2=O.Cl",
+        "mw": 264.75,
+        "source": "pubchem"
+    },
+    {
+        "cid": 101440415,
+        "mf": "C52H52N12O11",
+        "smiles": "C1=CC2=C(C(=C1)NC(=O)C3=NC4=C(C=CC=C4NC(=O)C5=NC6=C(C=CC=C6[N+](=O)[O-])C(=C5)OCCCN)C(=C3)OCCCN)N=C(C=C2OCCCN)C(=O)NC7=CC=CC8=C7N=C(C=C8OCCCN)C(=O)O",
+        "mw": 1021.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 141681572,
+        "mf": "C63H38F6N4S2",
+        "smiles": "CC1=C(C=C(S1)C2=CC(=CC(=C2)C3=NC4=CC=CC=C4C=C3)C5=NC6=CC=CC=C6C=C5)C7=C(C(C(C7(F)F)(F)F)(F)F)C8=C(SC(=C8)C9=CC(=CC(=C9)C1=NC2=CC=CC=C2C=C1)C1=NC2=CC=CC=C2C=C1)C",
+        "mw": 1029.099,
+        "source": "pubchem"
+    },
+    {
+        "cid": 95477,
+        "mf": "C13H13NO",
+        "smiles": "C1C(CNC2=C1C=CC3=CC=CC=C32)O",
+        "mw": 199.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2835221,
+        "mf": "C24H23NO8S3",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1)C4(C(=C(S2)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)C",
+        "mw": 549.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 820025,
+        "mf": "C15H17Cl2N3",
+        "smiles": "C1CN(CCN1CCCl)C2=C3C=CC(=CC3=NC=C2)Cl",
+        "mw": 310.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 820740,
+        "mf": "C10H12N4",
+        "smiles": "C1CCC2=NC3=NNC(=C3C=C2C1)N",
+        "mw": 188.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2314002,
+        "mf": "C24H22N2O2S",
+        "smiles": "C1CC2=CC=CC=C2N(C1)C(=O)C3=CC=C(S3)C(=O)N4CCCC5=CC=CC=C54",
+        "mw": 402.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 114988,
+        "mf": "C11H10N4",
+        "smiles": "CN1C2=C(C=CC3=C2C=CC=N3)N=C1N",
+        "mw": 198.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2835239,
+        "mf": "C29H33NO8S3",
+        "smiles": "CCOC(=O)C1=C(SC2=C(C13SC(=C(S3)C(=O)OCC)C(=O)OCC)C4=C(C=CC(=C4)C)NC2(C)C)C(=O)OCC",
+        "mw": 619.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2839884,
+        "mf": "C25H25NO8S3",
+        "smiles": "CC1=C2C(=CC=C1)C3=C(C(N2)(C)C)SC(=C(C34SC(=C(S4)C(=O)OC)C(=O)OC)C(=O)OC)C(=O)OC",
+        "mw": 563.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 375860,
+        "mf": "C16H10FNO3",
+        "smiles": "C1OC2=C(O1)C=C3C(=C2)C(=O)C=C(N3)C4=CC=CC=C4F",
+        "mw": 283.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5933012,
+        "mf": "C19H17NO2",
+        "smiles": "COC1=C(C=C(C=C1)/C=C/C2=NC3=CC=CC=C3C=C2)OC",
+        "mw": 291.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11060359,
+        "mf": "C32H36FNO4",
+        "smiles": "CC1(O[C@H](C[C@H](O1)/C=C/C2=C(C3=CC=CC=C3N=C2C4CC4)C5=CC=C(C=C5)F)CC(=O)OC(C)(C)C)C",
+        "mw": 517.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5746583,
+        "mf": "C16H16N2O6",
+        "smiles": "CCN1C=C(C(=O)C2=CC3=C(C=C21)OCO3)C(=O)N[C@@H](C)C(=O)O",
+        "mw": 332.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5735444,
+        "mf": "C15H10N2O3",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)/C=C/C3=CC=C(O3)[N+](=O)[O-]",
+        "mw": 266.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6065941,
+        "mf": "C12H9NO2",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)/C=C/C(=O)O",
+        "mw": 199.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1514384,
+        "mf": "C10H10N2",
+        "smiles": "C1=CC2=C(C=CC(=C2)CN)N=C1",
+        "mw": 158.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1511226,
+        "mf": "C14H13NO3",
+        "smiles": "C1CC2=C(C1)C(=O)N(C3=CC=CC=C23)CC(=O)O",
+        "mw": 243.26,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9802841,
+        "mf": "C17H10Cl2F3N3O3",
+        "smiles": "COC1=C2C(=C(C=C1)C(=O)N=C3C(=CN(C=C3Cl)O)Cl)C=CC(=N2)C(F)(F)F",
+        "mw": 432.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3078772,
+        "mf": "C14H4N2Na2O8",
+        "smiles": "C1=C(C2=C(C(=O)C(=O)C3=C2NC(=C3)C(=O)O)N=C1C(=O)[O-])C(=O)[O-].[Na+].[Na+]",
+        "mw": 374.17,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12018693,
+        "mf": "C10H10N2",
+        "smiles": "C1=CC(=C2C=CC=NC2=C1)CN",
+        "mw": 158.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 160055465,
+        "mf": "C42H26F6N4O2S4",
+        "smiles": "CC(=O)C1=CC2=NC=CC(=C2C=C1)SSC3=C4C=CC(=CC4=NC=C3)C(=O)C.C1=CC2=C(C=CN=C2C=C1C(F)(F)F)SSC3=C4C=CC(=CC4=NC=C3)C(F)(F)F",
+        "mw": 860.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 160589941,
+        "mf": "C40H26Cl2F5N13O4",
+        "smiles": "CC(C)(C)OC(=O)NC1=CC2=C(C=C(C=C2)Cl)N3C1=NN=N3.C1=CC2=C(C(=C1)C(F)(F)F)N3C(=NN=N3)C(=C2)C(=O)O.C1=CC(=C(C=C1C2=CC3=C(C=C(C=C3)Cl)N4C2=NN=N4)F)F",
+        "mw": 918.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135742188,
+        "mf": "C11H8ClN3O",
+        "smiles": "CC1=C2C(=NN1)C3=C(C=CC(=C3)Cl)NC2=O",
+        "mw": 233.65,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135640808,
+        "mf": "C30H24ClN5O6",
+        "smiles": "C[C@@H]1CC2=C(C(C3=C(N2)N=C(NC3=O)N)C4=CC5=C(C=C4)N=CC=C5)C(=O)[C@]16C(=O)C7=C(O6)C(=C(C=C7OC)OC)Cl",
+        "mw": 586.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1923,
+        "mf": "C9H7NO",
+        "smiles": "C1=CC2=C(C(=C1)O)N=CC=C2",
+        "mw": 145.16,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3139,
+        "mf": "C16H14N2O2",
+        "smiles": "COC1=CC2=C(C=C(C=N2)C3=CC=NC=C3)C(=C1)OC",
+        "mw": 266.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 84257,
+        "mf": "C13H11NO5",
+        "smiles": "CCOC(=O)C1=CNC2=CC3=C(C=C2C1=O)OCO3",
+        "mw": 261.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10145,
+        "mf": "C21H25NO4",
+        "smiles": "CN1CCC2=CC(=C(C3=C2C1CC4=CC(=C(C=C43)OC)OC)OC)OC",
+        "mw": 355.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5322399,
+        "mf": "C21H18BrNO3",
+        "smiles": "CC(=O)C1=CC2=C(C=C1)N[C@H]([C@@H]3[C@H]2C=CC3)C4=CC5=C(C=C4Br)OCO5",
+        "mw": 412.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1156700,
+        "mf": "C22H19N3OS",
+        "smiles": "CC1=CC2=CC3=C(N=C2C=C1)SC(=C3N)C(=O)N4CCCC5=CC=CC=C54",
+        "mw": 373.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 611339,
+        "mf": "C12H8N2O2",
+        "smiles": "CC1=NC2=CC=CC=C2C3=C1C(=O)NC3=O",
+        "mw": 212.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 132955,
+        "mf": "C13H17N3O",
+        "smiles": "CCCN[C@@H]1CC2=C3C(=CC=C2)NC(=O)N3C1",
+        "mw": 231.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1599104,
+        "mf": "C18H18N4OS4",
+        "smiles": "CC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)CSC4=NN=CN4C",
+        "mw": 434.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4492698,
+        "mf": "C42H40N4O2",
+        "smiles": "CC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCC4CCN(CC4)C(=O)C5=CC(=NC6=CC=CC=C65)C7=CC(=C(C=C7)C)C)C",
+        "mw": 632.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5919990,
+        "mf": "C19H14N2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)/C=C/C3=CNC4=CC=CC=C43",
+        "mw": 270.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 160971600,
+        "mf": "C47H30ClF3N6O6S",
+        "smiles": "CSC1=CC=CC(=C1)NC2=CC(=O)C3=C(C2=O)C=CC=N3.C1=CC=C(C(=C1)C(F)(F)F)NC2=CC(=O)C3=C(C2=O)C=CC=N3.C1=CC2=C(C(=O)C=C(C2=O)NC3=CC=C(C=C3)Cl)N=C1",
+        "mw": 899.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4452566,
+        "mf": "C35H32N4O4",
+        "smiles": "CC1=CC=C(O1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCC(C)(C)CNC(=O)C4=CC(=NC5=CC=CC=C54)C6=CC=C(O6)C",
+        "mw": 572.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 8022634,
+        "mf": "C18H20N2O6",
+        "smiles": "CCN1C=C(C(=O)C2=CC3=C(C=C21)OCO3)C(=O)N[C@@H](C(C)C)C(=O)O",
+        "mw": 360.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 160940730,
+        "mf": "C60H56ClF6N9O3",
+        "smiles": "CC1=NC2=C(C=CC=C2NC3=CC=C(C=C3)[C@H]4CNCCO4)C=C1.C1CO[C@H](CN1)C2=CC=C(C=C2)NC3=NC4=C(C=C3)C=C(C=C4)Cl.C1CO[C@H](CN1)C2=CC=C(C=C2)NC3=CC(=NC4=C3C=CC=C4C(F)(F)F)C(F)(F)F",
+        "mw": 1100.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 615872,
+        "mf": "C16H19N3O2S",
+        "smiles": "C1CCC2=NC3=C(C=C2C1)C(=C(S3)C(=O)N4CCOCC4)N",
+        "mw": 317.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3243455,
+        "mf": "C18H15N3O3",
+        "smiles": "CN1C(=CC2=C1C3=CC=CC=C3NC2=O)C(=O)NCC4=CC=CO4",
+        "mw": 321.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3263925,
+        "mf": "C38H38N4O4",
+        "smiles": "CC1=CC=C(O1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCCCCCCCCNC(=O)C4=CC(=NC5=CC=CC=C54)C6=CC=C(O6)C",
+        "mw": 614.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 156059,
+        "mf": "C30H49N3O",
+        "smiles": "C[C@@H]1C[C@H]2CC3=N[C@@H](CC[C@@H]3[C@@H]4C[C@H]2[C@H](C1)N(C4)C)C[C@H]5C[C@@H](C[C@@H]6[C@H]5CCCN6C(=O)C)C",
+        "mw": 467.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2840845,
+        "mf": "C25H25NO9S3",
+        "smiles": "CC1(C2=C(C3=C(N1)C=CC(=C3)OC)C4(C(=C(S2)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)C",
+        "mw": 579.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3003936,
+        "mf": "C11H9NO2S",
+        "smiles": "CC1=CC(=S)C2=CC3=C(C=C2N1)OCO3",
+        "mw": 219.26,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135461291,
+        "mf": "C18H14BrNO3",
+        "smiles": "COC1=C(C=C(C(=C1)/C=C/C2=NC3=C(C=CC=C3O)C=C2)Br)O",
+        "mw": 372.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 164569,
+        "mf": "C10H7N3",
+        "smiles": "C1=CNC2=CC=C3C(=NC=N3)C2=C1",
+        "mw": 169.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2997918,
+        "mf": "C20H23N3O",
+        "smiles": "CC1=CC=C(C=C1)C2C3=C(NN=C3NC4=C2C(=O)CC(C4)(C)C)C",
+        "mw": 321.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 181833,
+        "mf": "C33H31N5",
+        "smiles": "C1CN(CCN1CCCNC2=CC=NC3=CC4=CC=CC=C4C=C23)C5=CC=NC6=CC7=CC=CC=C7C=C56",
+        "mw": 497.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 182791,
+        "mf": "C19H21N3O",
+        "smiles": "C1COCCN1CCNC2=CC=NC3=CC4=CC=CC=C4C=C23",
+        "mw": 307.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135506615,
+        "mf": "C20H16N4O",
+        "smiles": "C1CC2=C(C(=NN2C1)C3=CC=CC=N3)C4=C5C=CC(=CC5=NC=C4)O",
+        "mw": 328.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2851815,
+        "mf": "C28H29NO10S3",
+        "smiles": "CCOC1=CC=CC2=C1N(C(C3=C2C4(C(=C(S3)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)(C)C)C(=O)C",
+        "mw": 635.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135417548,
+        "mf": "C20H22N4O2",
+        "smiles": "CC1=CC=C(C=C1)C2C3=C(CC(CC3=O)(C)C)NC4=C2C(=O)NC(=N4)N",
+        "mw": 350.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2869858,
+        "mf": "C19H19N3OS4",
+        "smiles": "CC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)CSC4=NC=CN4C",
+        "mw": 433.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4397146,
+        "mf": "C46H50N6O2",
+        "smiles": "CC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCCCN4CCN(CC4)CCCNC(=O)C5=CC(=NC6=CC=CC=C65)C7=CC(=C(C=C7)C)C)C",
+        "mw": 718.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2874795,
+        "mf": "C12H9NO5",
+        "smiles": "C1COC2=C(O1)C=C3C(=C2)NC=C(C3=O)C(=O)O",
+        "mw": 247.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1124655,
+        "mf": "C26H18N2O3",
+        "smiles": "COC1=CC=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)OC4=CC=CC5=C4N=CC=C5",
+        "mw": 406.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6247101,
+        "mf": "C20H13Cl2NO2",
+        "smiles": "C\\\\1CC2=C(C3=CC=CC=C3N=C2/C1=C/C4=CC(=C(C=C4)Cl)Cl)C(=O)O",
+        "mw": 370.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2861871,
+        "mf": "C14H13NO2S",
+        "smiles": "CC1CC2=C(N=C3C=CC(=CC3=C2S1)C(=O)O)C",
+        "mw": 259.329,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2854638,
+        "mf": "C19H14N2O3",
+        "smiles": "C1C(C2=C(C3=CC=CC=C3C=C2)NC1=O)C4=CC(=CC=C4)[N+](=O)[O-]",
+        "mw": 318.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2869800,
+        "mf": "C20H21N3O2S4",
+        "smiles": "CCOC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)CSC4=NC=CN4C",
+        "mw": 463.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2869991,
+        "mf": "C18H14N2O",
+        "smiles": "C1C(NC2=C(C1=O)C3=CC=CC=C3C=C2)C4=CN=CC=C4",
+        "mw": 274.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3091945,
+        "mf": "C26H27NO9S3",
+        "smiles": "CCOC1=CC2=C(C=C1)NC(C3=C2C4(C(=C(S3)C(=O)OC)C(=O)OC)SC(=C(S4)C(=O)OC)C(=O)OC)(C)C",
+        "mw": 593.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 22132806,
+        "mf": "C17H14N2O5",
+        "smiles": "COC1=CC2=C(C=CN=C2C=C1OC)OC3=CC=C(C=C3)[N+](=O)[O-]",
+        "mw": 326.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9594283,
+        "mf": "C31H31N3O4",
+        "smiles": "C/C(=N\\\\NC(=O)C(C1=CC=CC=C1)OC)/C2=CC3=C(C=C2)NC(C4C3C=CC4)C5=CC=C(C=C5)C(=O)OC",
+        "mw": 509.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10851308,
+        "mf": "C15H13F3N2O",
+        "smiles": "CC1(C=CC2=CC3=C(C=C2N1)NC(=O)C=C3C(F)(F)F)C",
+        "mw": 294.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135346474,
+        "mf": "C62H52F6N6",
+        "smiles": "CC1(C2=C(C=CC=C2F)C(=NC1(C)C)C3=CC4=CC=CC=C4N=C3)C.CC1(C(C2=CC=CC=C2C(=N1)C3=CC4=CC=CC=C4N=C3)(F)F)C.CC1(C(C2=C(C=CC=C2F)C(=N1)C3=CC4=CC=CC=C4N=C3)(F)F)C",
+        "mw": 995.1,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46928040,
+        "mf": "C23H26FN3O4",
+        "smiles": "COC1=CC2=C(C=CN=C2C=C1OCCCN3CCOCC3)OC4=C(C=C(C=C4)N)F",
+        "mw": 427.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 14896613,
+        "mf": "C10H8N4",
+        "smiles": "C1=CC=C2C(=C1)C3=C(C(=N2)N)NC=N3",
+        "mw": 184.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135500758,
+        "mf": "C18H14BrNO3",
+        "smiles": "COC1=CC(=CC(=C1O)/C=C/C2=NC3=C(C=CC=C3O)C=C2)Br",
+        "mw": 372.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135500766,
+        "mf": "C19H17NO3",
+        "smiles": "CCOC1=CC=CC(=C1O)/C=C/C2=NC3=C(C=CC=C3O)C=C2",
+        "mw": 307.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53001498,
+        "mf": "C21H19F2N3O",
+        "smiles": "C1CCN(CC1)C(=O)C2=CN=C3C=CC(=CC3=C2NC4=CC=CC=C4F)F",
+        "mw": 367.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53407553,
+        "mf": "C27H22N2O4",
+        "smiles": "C1=CC=C2C(=C1)C(C3=CC=CC=C32)COC(=O)NC(CC4=CC=NC5=CC=CC=C45)C(=O)O",
+        "mw": 438.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53407913,
+        "mf": "C10H9Br2N",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)CBr.Br",
+        "mw": 302.99,
+        "source": "pubchem"
+    },
+    {
+        "cid": 33730624,
+        "mf": "C11H9N3O2",
+        "smiles": "COC1=CC=CC2=C3C(=CN=C21)C(=O)NN3",
+        "mw": 215.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53032696,
+        "mf": "C22H22FN3OS",
+        "smiles": "CSC1=CC=CC(=C1)NC2=C3C=C(C=CC3=NC=C2C(=O)N4CCCCC4)F",
+        "mw": 395.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46912223,
+        "mf": "C19H14F4N4O2S",
+        "smiles": "C1CC1[C@@H]2C3=C(C4=C(N2S(=O)(=O)C5=CN=C(C=C5)C(F)(F)F)C=CC(=C4)F)NN=C3",
+        "mw": 438.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 53001503,
+        "mf": "C22H22FN3O2",
+        "smiles": "COC1=CC=C(C=C1)NC2=C3C=C(C=CC3=NC=C2C(=O)N4CCCCC4)F",
+        "mw": 379.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135346381,
+        "mf": "C62H54F4N6O",
+        "smiles": "CC1(CN=C(C2=C(O1)C(=CC=C2)F)C3=CC4=CC=CC=C4N=C3)C.CC1(C2=C(C=CC=C2F)C(=NC1(C)C)C3=CC4=CC=CC=C4N=C3)C.CC1(C(C2=CC=CC=C2C(=N1)C3=CC4=CC=CC=C4N=C3)(F)F)C",
+        "mw": 975.1,
+        "source": "pubchem"
+    },
+    {
+        "cid": 42636449,
+        "mf": "C12H10Cl2N2OPd",
+        "smiles": "C1COC(=N1)C2=NC3=CC=CC=C3C=C2.Cl[Pd]Cl",
+        "mw": 375.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 71359802,
+        "mf": "C30H20N2",
+        "smiles": "C1=CC=C(C=C1)C=CC2=CC(=NC3=C2C4=CC=CC=C4C=C3)C5=NC6=CC=CC=C6C=C5",
+        "mw": 408.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135500764,
+        "mf": "C18H15NO3",
+        "smiles": "COC1=C(C=CC(=C1)/C=C/C2=NC3=C(C=CC=C3O)C=C2)O",
+        "mw": 293.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 117064515,
+        "mf": "C18H23NO",
+        "smiles": "CC1CCC2=C(O1)N=C3C=CC(=CC3=C2C)C(C)(C)C",
+        "mw": 269.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 161595635,
+        "mf": "C60H44BrF4N9",
+        "smiles": "CC1=NC(=CC=C1)C2=C(N=C(N2)CC3=CC(=C(C=C3)F)Br)C4=CC5=C(C=C4)N=CC=C5.CC1=NC(=CC=C1)C2=C(N=C(N2)CC3=CC=CC=C3C(F)(F)F)C4=CC5=C(C=C4)N=CC=C5.C1=CC=C2C(=C1)C=CC=N2",
+        "mw": 1046.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4325318,
+        "mf": "C14H10ClN3OS",
+        "smiles": "C1=CC=C2C(=C1)C(=CC(=N2)C3=CC=C(S3)Cl)C(=O)NN",
+        "mw": 303.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 869670,
+        "mf": "C20H19NO2",
+        "smiles": "CC(C)(C)C1=CC=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)O",
+        "mw": 305.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 652977,
+        "mf": "C18H18N4OS4",
+        "smiles": "CC1=CC2=C(C=C1)C3=C(C(N2C(=O)CSC4=NN=CN4C)(C)C)SSC3=S",
+        "mw": 434.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5311899,
+        "mf": "C11H9N3O3",
+        "smiles": "C1OC2=CC3=CC(=C(N=C3C=C2O1)N)C(=O)N",
+        "mw": 231.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1602690,
+        "mf": "C12H9NO4",
+        "smiles": "C1COC2=C(O1)C=C3C=C(C(=O)NC3=C2)C=O",
+        "mw": 231.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1272562,
+        "mf": "C24H28N4O3",
+        "smiles": "CCOC(=O)C1=CN=C2C=CC(=CC2=C1NC3=CC=C(C=C3)N4CCN(CC4)C)OC",
+        "mw": 420.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 653127,
+        "mf": "C18H17N3",
+        "smiles": "CC1=CC(=CC=C1)N2CCC3=C(C4=CC=CC=C4N=C32)N",
+        "mw": 275.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 805756,
+        "mf": "C14H11N5O2S",
+        "smiles": "C=CCN1C(=NC(=N1)[N+](=O)[O-])SC2=CC=CC3=C2N=CC=C3",
+        "mw": 313.34,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1280531,
+        "mf": "C10H7N3S",
+        "smiles": "C1=CC=C2C(=C1)C=CC3=NNC(=S)N32",
+        "mw": 201.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 93534,
+        "mf": "C12H12N4",
+        "smiles": "CNC1=NC2=C(N1C)C=CC3=C2C=CC=N3",
+        "mw": 212.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 342101,
+        "mf": "C15H12N2OS",
+        "smiles": "CSC1=C(C(=O)NC2=C1CCC3=CC=CC=C32)C#N",
+        "mw": 268.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1286462,
+        "mf": "C21H19NO3S3",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)COC4=CC=C(C=C4)OC)C(=S)SS2)C",
+        "mw": 429.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4302450,
+        "mf": "C22H19NO2S",
+        "smiles": "CC1(CC2=C(C(C3=C(N2)C4=CC=CC=C4C3=O)C5=CC=CS5)C(=O)C1)C",
+        "mw": 361.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4347191,
+        "mf": "C21H20N4O2S2",
+        "smiles": "CC1=CC=C(C=C1)C(=O)NC2=NN=C(S2)SCC(=O)N3CCCC4=CC=CC=C43",
+        "mw": 424.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5326914,
+        "mf": "C33H36N4O3",
+        "smiles": "CC(C)C[C@H]1C(=O)N(CCC(=O)N1CC2=CC3=CC=CC=C3N=C2)[C@@H](CC4=CC5=CC=CC=C5C=C4)C(=O)NC",
+        "mw": 536.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 123723,
+        "mf": "C23H23NO3",
+        "smiles": "C1CCC(C1)[C@H](C2=CC=C(C=C2)OCC3=NC4=CC=CC=C4C=C3)C(=O)O",
+        "mw": 361.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4351553,
+        "mf": "C30H24N2O4S3",
+        "smiles": "CC1(C2=C(C3=C(N1C(=O)C(CC4=CC=CC=C4)N5C(=O)C6=CC=CC=C6C5=O)C=CC(=C3)OC)C(=S)SS2)C",
+        "mw": 572.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 847400,
+        "mf": "C11H6ClNO3",
+        "smiles": "C1OC2=CC3=CC(=C(N=C3C=C2O1)Cl)C=O",
+        "mw": 235.62,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4354520,
+        "mf": "C21H16ClN3O3",
+        "smiles": "CC(=O)N1C(CC(=N1)C2=CC=CC=C2)C3=C(N=C4C=C5C(=CC4=C3)OCO5)Cl",
+        "mw": 393.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4353641,
+        "mf": "C31H24ClNO4",
+        "smiles": "CC1(CC2=C(C(C3=C(N2)C4=CC=CC=C4C3=O)C5=CC(=CC=C5)OC(=O)C6=CC=C(C=C6)Cl)C(=O)C1)C",
+        "mw": 510.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4325660,
+        "mf": "C31H26BrN3O3S",
+        "smiles": "CCCCC1=CC=C(C=C1)C2=NC3=C(C=C(C=C3)Br)C(=C2)C(=O)NC4=C(C(=CS4)C5=CN=CC=C5)C(=O)OC",
+        "mw": 600.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 951254,
+        "mf": "C18H12N4O4",
+        "smiles": "CC1=CC(=CC=C1)N2C3=C(C=C(C=C3)[N+](=O)[O-])C=C4C2=NC(=O)NC4=O",
+        "mw": 348.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1636339,
+        "mf": "C19H20N2OS5",
+        "smiles": "CC1=CC2=C(C=C1C)N(C(C3=C2C(=S)SS3)(C)C)C(=O)CSC4=NCCS4",
+        "mw": 452.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 7433743,
+        "mf": "C19H16BrNO2",
+        "smiles": "C1C=C[C@@H]2[C@H]1[C@@H](NC3=CC=CC=C23)C4=CC5=C(C=C4Br)OCO5",
+        "mw": 370.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6621648,
+        "mf": "C22H21N3O2",
+        "smiles": "CCC1=CC2=C3C(=CN=C2C=C1)C(=NN3CC(=O)OCC)C4=CC=CC=C4",
+        "mw": 359.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6622540,
+        "mf": "C18H21N3O2S",
+        "smiles": "CCN1C2=CC=CC=C2C3=C(C1=O)C=C(S3)C(=O)NCCN(C)C",
+        "mw": 343.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6624732,
+        "mf": "C26H21NO5S",
+        "smiles": "CCC1=CC=C(C=C1)S(=O)(=O)C2=C(C=NC3=CC4=C(C=C32)OCCO4)C(=O)C5=CC=CC=C5",
+        "mw": 459.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4056795,
+        "mf": "C17H12N4",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)C3=C(NN=C3)C4=CN=CC=C4",
+        "mw": 272.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 989605,
+        "mf": "C26H20N2O2",
+        "smiles": "C1=CC2=C(C(=C1)OCC3=CC=C(C=C3)COC4=CC=CC5=C4N=CC=C5)N=CC=C2",
+        "mw": 392.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 997433,
+        "mf": "C17H13NOS4",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)C4=CC=CS4)C(=S)SS2)C",
+        "mw": 375.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 982947,
+        "mf": "C18H16N4O2S",
+        "smiles": "CC1=CC2=NN=C(N2C3=CC=CC=C13)SCC(=O)NCC4=CC=CO4",
+        "mw": 352.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 8022644,
+        "mf": "C16H16N2O6",
+        "smiles": "CCN1C=C(C(=O)C2=CC3=C(C=C21)OCO3)C(=O)NCCC(=O)O",
+        "mw": 332.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1007057,
+        "mf": "C20H16FNO2S3",
+        "smiles": "CC1(C2=C(C3=C(N1C(=O)C4=CC=C(C=C4)F)C(=CC=C3)OC)C(=S)SS2)C",
+        "mw": 417.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 994003,
+        "mf": "C19H16BrNO3",
+        "smiles": "CC(C)OC1=CC=CC(=C1)C2=NC3=C(C=C(C=C3)Br)C(=C2)C(=O)O",
+        "mw": 386.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6622575,
+        "mf": "C22H21N3O2",
+        "smiles": "CC1=CC=C(C=C1)CNC(=O)C2=CC3=C(N2C)C4=CC=CC=C4N(C3=O)C",
+        "mw": 359.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6617272,
+        "mf": "C25H28N4O6S",
+        "smiles": "CCOC(=O)N1CCN(CC1)C(=O)C2=CNC3=C(C2=O)C=C(C=C3)S(=O)(=O)N(C)C4=CC=CC(=C4)C",
+        "mw": 512.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 17759550,
+        "mf": "C16H9Cl2FN4",
+        "smiles": "C1=CC(=C(C=C1NC2=C3C=C(C=C(C3=NC=C2C#N)Cl)N)Cl)F",
+        "mw": 347.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9868017,
+        "mf": "C23H27ClN4O3",
+        "smiles": "C[C@@H]1CN(C[C@@H](N1)C)C(=O)C2=CC3=C(N=CN3C4=C2C=C(C=C4)Cl)C(=O)OC(C)(C)C",
+        "mw": 442.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 8022631,
+        "mf": "C15H14N2O6",
+        "smiles": "CCN1C=C(C(=O)C2=CC3=C(C=C21)OCO3)C(=O)NCC(=O)O",
+        "mw": 318.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 22765632,
+        "mf": "C10H5BrN2O2",
+        "smiles": "C1=CC2=NC=C3C(=C2C=C1Br)OC(=O)N3",
+        "mw": 265.06,
+        "source": "pubchem"
+    },
+    {
+        "cid": 58505233,
+        "mf": "C24H30N4O3Si",
+        "smiles": "CC(C)(C)[Si](C)(C)O[C@@H](CN=[N+]=[N-])C1=C2C=CC(=O)NC2=C(C=C1)OCC3=CC=CC=C3",
+        "mw": 450.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 46843395,
+        "mf": "C13H11NO2",
+        "smiles": "CC1C=CC2=C(O1)C3=CC=CC=C3NC2=O",
+        "mw": 213.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 160142254,
+        "mf": "C31H31ClF2N8",
+        "smiles": "CC(C)(C)CNC1=C2C=C(C=C(C2=NC=C1C#N)Cl)N[C@@H](C3=C4C=CC=NC4=CC=C3)C5=CN(NN5)C6(CC6)C(F)F",
+        "mw": 589.1,
+        "source": "pubchem"
+    },
+    {
+        "cid": 76853884,
+        "mf": "C21H17BrN4",
+        "smiles": "CC1=NC2=CN=C3C=CC(=CC3=C2N1C4=CC=C(C=C4)C(C)(C)C#N)Br",
+        "mw": 405.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 118703344,
+        "mf": "C15H16N2O4",
+        "smiles": "CC(C)(C)OC(=O)NC1=NC2=CC=CC(=C2C=C1)C(=O)O",
+        "mw": 288.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 118607432,
+        "mf": "C28H38N4O3",
+        "smiles": "CC1=CC=C(O1)C2=NC3=CC(=C(C=C3C(=C2)NC4CCN(CC4)C)OC)OCCCN5CCCC5",
+        "mw": 478.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 132085174,
+        "mf": "C41H47N5O2S2",
+        "smiles": "C1CN(CCN1CCCCOC2=CC3=C(C=C2)C=CC(=N3)OCCCCN4CCN(CC4)C5=C6C=CSC6=CC=C5)C7=C8C=CSC8=CC=C7",
+        "mw": 706.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 131747723,
+        "mf": "C100H108Cl4N8O4",
+        "smiles": "CC[C@H](C1CCC(CC1)C2=CC3=CC=CC=C3N=C2)NC(=O)C4=CC=C(C=C4)Cl.CC[C@H](C1CCC(CC1)C2=CC3=CC=CC=C3N=C2)NC(=O)C4=CC=C(C=C4)Cl.CC[C@@H](C1CCC(CC1)C2=CC3=CC=CC=C3N=C2)NC(=O)C4=CC=C(C=C4)Cl.CC[C@@H](C1CCC(CC1)C2=CC3=CC=CC=C3N=C2)NC(=O)C4=CC=C(C=C4)Cl",
+        "mw": 1627.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1135539,
+        "mf": "C23H21N3OS",
+        "smiles": "CC1=C2C=C3C(=C(SC3=NC2=C(C=C1)C)C(=O)N4CCCC5=CC=CC=C54)N",
+        "mw": 387.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2329076,
+        "mf": "C18H13ClN2O3",
+        "smiles": "C1=CC=C2C(=C1)C(=CC(=N2)C3=CC=C(C=C3)Cl)C(=O)NCC(=O)O",
+        "mw": 340.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6483745,
+        "mf": "C10H10N2",
+        "smiles": "C1=CC=C2C(=C1)C=C(C=N2)CN",
+        "mw": 158.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6324460,
+        "mf": "C19H14N2OS",
+        "smiles": "C1=CC=C2C(=C1)C(=CC(=O)N2)CSC3=CC=CC4=C3N=CC=C4",
+        "mw": 318.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5153389,
+        "mf": "C9H8BNO2",
+        "smiles": "B(C1=C2C=CC=NC2=CC=C1)(O)O",
+        "mw": 172.98,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10176322,
+        "mf": "C11H12N2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)CCN",
+        "mw": 172.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1504905,
+        "mf": "C18H21N7OS",
+        "smiles": "C1CCC2=NC3=C(C=C2C1)C(=C(S3)C4=NC(=NC(=N4)N5CCOCC5)N)N",
+        "mw": 383.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11183845,
+        "mf": "C13H13NO3",
+        "smiles": "CC1=NC2=C(C=C1)C3=C(C=C2)OC[C@@H](O3)CO",
+        "mw": 231.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 12415751,
+        "mf": "C12H11NO2",
+        "smiles": "C1=CC=C2C(=C1)C=C(C=N2)CCC(=O)O",
+        "mw": 201.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 17749991,
+        "mf": "C14H13BrF3NO2S",
+        "smiles": "COC(CSC1=CC(=NC2=C1C=C(C=C2)Br)C(F)(F)F)OC",
+        "mw": 396.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 15948325,
+        "mf": "C32H33N3O7S",
+        "smiles": "CCOC1=C2CN(C(=O)C2=C(C3=C1N=CC=C3)OCC)C4=C(C=C(C=C4)CS(=O)(=O)NC(=O)CC5=CC=CC=C5OC)C",
+        "mw": 603.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1554061,
+        "mf": "C20H19ClN2S2",
+        "smiles": "CC1=C2C(=CC=C1)C3=C(C(N2)(C)C)SSC3=NC4=C(C=C(C=C4)Cl)C",
+        "mw": 387.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 25195253,
+        "mf": "C16H14ClF3N2O",
+        "smiles": "CCC1=C(C2=C(N1CC(F)(F)F)C=CC3=C2C(=CC(=O)N3)Cl)C",
+        "mw": 342.74,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10583861,
+        "mf": "C10H9NO3",
+        "smiles": "C1CC(=O)NC2=CC3=C(C=C21)OCO3",
+        "mw": 191.18,
+        "source": "pubchem"
+    },
+    {
+        "cid": 11049065,
+        "mf": "C31H25FNOP",
+        "smiles": "C1CC1C2=NC3=CC=CC=C3C(=C2CP(=O)(C4=CC=CC=C4)C5=CC=CC=C5)C6=CC=C(C=C6)F",
+        "mw": 477.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 158252442,
+        "mf": "C59H40Cl4F2N6O6",
+        "smiles": "CC(C)(C1=NC2=C(C=CC(=C2C=C1)Cl)O)C3=NC4=C(C=CC(=C4C=C3)Cl)O.C1=CC2=C(C(=C1)O)N=C(C=C2)C(C3=NC4=C(C=CC=C4O)C=C3)(F)F.C1=CC2=C(C=CC(=C2N=C1CC3=NC4=C(C=CC(=C4C=C3)Cl)O)O)Cl",
+        "mw": 1108.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 162368457,
+        "mf": "C46H55F6N3O4",
+        "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2C(=O)NC4=C(C=CC(=C4)C(F)(F)F)C(F)(F)F)CC[C@@H]5[C@@]3(C=CC(=O)N5C(=O)[C@@H]6CC[C@@H]7[C@@]6(CC[C@H]8[C@H]7CC[C@@H]9[C@@]8(C=CC(=O)N9)C)C)C",
+        "mw": 827.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 75412526,
+        "mf": "C14H18ClN3",
+        "smiles": "C1CN(CCN1)CC2=CC=NC3=CC=CC=C23.Cl",
+        "mw": 263.76,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135743876,
+        "mf": "C21H21N9O4",
+        "smiles": "CN1C2=C(C3=C(C(=C2)NC4=NC5=C(C(=O)N4)N=CN5[C@H]6C[C@@H]([C@H](O6)CO)O)N=CC=C3)N=C1N",
+        "mw": 463.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135743956,
+        "mf": "C17H17NO3",
+        "smiles": "CC(=CCC1=C(C=CC2=C1N=C3C(=C2OC)C=CO3)O)C",
+        "mw": 283.32,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135629208,
+        "mf": "C21H17N5O3",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)C(=O)NCCNC(=O)C3=NC4=CC=CC=C4C(=O)N3",
+        "mw": 387.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 383961,
+        "mf": "C14H14ClN3",
+        "smiles": "CC(C)CN1C=NC2=C1C3=CC=CC=C3N=C2Cl",
+        "mw": 259.73,
+        "source": "pubchem"
+    },
+    {
+        "cid": 646096,
+        "mf": "C14H15NO2",
+        "smiles": "CC1=CC2=C(C=C1)NC(C3C2C=CC3)C(=O)O",
+        "mw": 229.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 644103,
+        "mf": "C17H10FN3O3",
+        "smiles": "C1=CC2=C3C(=CN=C2C(=C1)F)C(=O)N(N3)C4=CC=C(C=C4)C(=O)O",
+        "mw": 323.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 90262,
+        "mf": "C10H5ClF3N",
+        "smiles": "C1=CC2=C(C=CN=C2C(=C1)C(F)(F)F)Cl",
+        "mw": 231.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1554596,
+        "mf": "C27H23N3O4S2",
+        "smiles": "CC1=CC2=C(C=C1)C3=C(C(N2C(=O)C4=CC=C(C=C4)[N+](=O)[O-])(C)C)SSC3=NC5=CC=CC=C5OC",
+        "mw": 517.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 117355,
+        "mf": "C12H16N2",
+        "smiles": "C1CC2=CC=CC=C2N3C1CNCC3",
+        "mw": 188.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3990423,
+        "mf": "C19H22N4O2",
+        "smiles": "CCCN1C2=NC3=C(C=CC=C3C=C2C(=N1)NC(=O)C4CCCO4)C",
+        "mw": 338.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10243,
+        "mf": "C10H7NO2",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)C(=O)O",
+        "mw": 173.17,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10426659,
+        "mf": "C21H20N4",
+        "smiles": "C1CCC(C1)C2=NC3=C(N2)C(=NC4=CC=CC=C43)NC5=CC=CC=C5",
+        "mw": 328.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4376679,
+        "mf": "C32H30N4O2S2",
+        "smiles": "CC1CCC2=NC3=C(C=C2C1)C(=C(S3)C(=O)C4=CC=C(C=C4)C(=O)C5=C(C6=C(S5)N=C7CCC(CC7=C6)C)N)N",
+        "mw": 566.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135653593,
+        "mf": "C27H28N2O6",
+        "smiles": "CC1=NOC2=C1C(C3=C(N2)CC(CC3=O)C4=CC=C(C=C4)OC)C5=C(C(=C(C=C5)OC)OC)OC",
+        "mw": 476.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4464598,
+        "mf": "C19H12F3N3",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)C3=C(NN=C3)C4=CC(=CC=C4)C(F)(F)F",
+        "mw": 339.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1553583,
+        "mf": "C23H21NO2S3",
+        "smiles": "CC1=CC2=C(C=C1)N(C(C3=C2C(=S)SS3)(C)C)C(=O)/C=C/C4=CC=C(C=C4)OC",
+        "mw": 439.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 134468,
+        "mf": "C17H14N2",
+        "smiles": "C1CC2=CC(=NN2C3=CC=CC=C31)C4=CC=CC=C4",
+        "mw": 246.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5867402,
+        "mf": "C18H15NO",
+        "smiles": "COC1=CC=CC=C1/C=C/C2=CC=NC3=CC=CC=C23",
+        "mw": 261.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2981144,
+        "mf": "C18H16N2O2",
+        "smiles": "C1C=CC2C1C(NC3=C2C=C(C=C3)C(=O)O)C4=CN=CC=C4",
+        "mw": 292.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1615243,
+        "mf": "C29H23ClN2O2S3",
+        "smiles": "CC1=CC2=C(C=C1)C3=C(C(N2C(=O)C4=C(C5=CC=CC=C5S4)Cl)(C)C)SSC3=NC6=CC=CC=C6OC",
+        "mw": 563.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4465880,
+        "mf": "C20H20N2O2",
+        "smiles": "C1CCN(C1)C(C2=CC(=CC=C2)O)C3=C(C4=C(C=CC=N4)C=C3)O",
+        "mw": 320.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3002912,
+        "mf": "C13H13NO2",
+        "smiles": "CCOC(=O)CC1=CC=NC2=CC=CC=C12",
+        "mw": 215.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 100790,
+        "mf": "C13H10F3NO2",
+        "smiles": "C1CC2=CC3=C(C=C2NC1)OC(=O)C=C3C(F)(F)F",
+        "mw": 269.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2835247,
+        "mf": "C29H33NO8S3",
+        "smiles": "CCOC(=O)C1=C(SC2=C(C13SC(=C(S3)C(=O)OCC)C(=O)OCC)C4=C(C=C(C=C4)C)NC2(C)C)C(=O)OCC",
+        "mw": 619.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 104523,
+        "mf": "C14H12F3NO2",
+        "smiles": "CN1CCCC2=CC3=C(C=C21)OC(=O)C=C3C(F)(F)F",
+        "mw": 283.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1561275,
+        "mf": "C16H14N4OS5",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)CSC4=NN=C(S4)N)C(=S)SS2)C",
+        "mw": 438.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2997458,
+        "mf": "C15H12N2O3",
+        "smiles": "C1C(C2=CC3=C(C=C2NC1=O)OCO3)C4=CN=CC=C4",
+        "mw": 268.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2999370,
+        "mf": "C20H23N3O2",
+        "smiles": "CC1=C2C(C3=C(CC(CC3=O)(C)C)NC2=NN1)C4=CC=C(C=C4)OC",
+        "mw": 337.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3434000,
+        "mf": "C46H50N6O2+2",
+        "smiles": "CC1=CC2=C(C=C1C)NC3=C2C=[N+](C4=CC=CC=C43)CC(=O)NCCCCCCCCNC(=O)C[N+]5=CC6=C(C7=CC=CC=C75)NC8=C6C=C(C(=C8)C)C",
+        "mw": 718.9,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4423049,
+        "mf": "C34H27Cl2N5O2S2",
+        "smiles": "C1CN(CCN1CCNC(=O)C2=CC(=NC3=CC=CC=C32)C4=CC=C(S4)Cl)C(=O)C5=CC(=NC6=CC=CC=C65)C7=CC=C(S7)Cl",
+        "mw": 672.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2825494,
+        "mf": "C20H21NO2",
+        "smiles": "C1C2CC3CC1CC(C2)(C3)C4=NC5=CC=CC=C5C(=C4)C(=O)O",
+        "mw": 307.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4962866,
+        "mf": "C16H11N3O",
+        "smiles": "C1=CC=C(C=C1)N2C=C3C4=CC=CC=C4NC(=O)C3=N2",
+        "mw": 261.279,
+        "source": "pubchem"
+    },
+    {
+        "cid": 2855025,
+        "mf": "C19H15NO",
+        "smiles": "C1C(C2=C(C=CC3=CC=CC=C32)NC1=O)C4=CC=CC=C4",
+        "mw": 273.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5897541,
+        "mf": "C20H13ClFNO2",
+        "smiles": "C\\\\1CC2=C(C3=CC=CC=C3N=C2/C1=C/C4=C(C=CC=C4Cl)F)C(=O)O",
+        "mw": 353.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6177031,
+        "mf": "C18H13NO3",
+        "smiles": "C\\\\1CC2=C(C3=CC=CC=C3N=C2/C1=C/C4=CC=CO4)C(=O)O",
+        "mw": 291.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1629543,
+        "mf": "C25H21ClN2OS2",
+        "smiles": "CC1=CC2=C(C=C1)C3=C(C(N2)(C)C)SSC3=NC4=C(C=CC(=C4)Cl)OC5=CC=CC=C5",
+        "mw": 465.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3497737,
+        "mf": "C24H26ClN3O5S",
+        "smiles": "CCN(CC)C(=O)C1=CC2=C(C=C1)NC(C3C2C(C(C3)SC4=CC=CC=C4[N+](=O)[O-])Cl)C(=O)O",
+        "mw": 504.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1070479,
+        "mf": "C19H15N3O2",
+        "smiles": "CNC1=NC2=C(C=CC=C2OC3=NC4=C(C=CC=C4O)C=C3)C=C1",
+        "mw": 317.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1619545,
+        "mf": "C30H29Cl2N3O2S2",
+        "smiles": "CCOC1=CC2=C(C=C1)N(C(C3=C2C(=NC4=CC=C(C=C4)C(C)C)SS3)(C)C)C(=O)NC5=CC(=C(C=C5)Cl)Cl",
+        "mw": 598.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6913206,
+        "mf": "C11H10N4",
+        "smiles": "[2H]C([2H])([2H])N1C2=C(C3=C(C=C2)N=CC=C3)N=C1N",
+        "mw": 201.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1602511,
+        "mf": "C15H18BrN3",
+        "smiles": "CCCCN1CCC2=C(C3=C(C=CC(=C3)Br)N=C21)N",
+        "mw": 320.23,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6247103,
+        "mf": "C23H21NO5",
+        "smiles": "COC1=CC(=CC(=C1OC)OC)/C=C/2\\\\CCC3=C(C4=CC=CC=C4N=C23)C(=O)O",
+        "mw": 391.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4453330,
+        "mf": "C39H36N4O2",
+        "smiles": "CC1=C(C=C(C=C1)C2=NC3=CC=CC=C3C(=C2)C(=O)NCCCNC(=O)C4=CC(=NC5=CC=CC=C54)C6=CC(=C(C=C6)C)C)C",
+        "mw": 592.7,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10182921,
+        "mf": "C25H26N6O3",
+        "smiles": "COC1=C(C=C2C(=C1)C(=C(C=N2)C#N)NC3=CC4=C(C=C3)C=NN4)OCCCN5CCOCC5",
+        "mw": 458.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 5376707,
+        "mf": "C16H12N2",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=N2)/C=C/C3=CN=CC=C3",
+        "mw": 232.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10890359,
+        "mf": "C16H13NO2",
+        "smiles": "C1=CC=C(C=C1)COC2=CC=CC3=C2NC(=O)C=C3",
+        "mw": 251.28,
+        "source": "pubchem"
+    },
+    {
+        "cid": 10903550,
+        "mf": "C18H14ClNO3",
+        "smiles": "C1=CC=C(C=C1)COC2=C3C(=C(C=C2)C(=O)CCl)C=CC(=O)N3",
+        "mw": 327.8,
+        "source": "pubchem"
+    },
+    {
+        "cid": 14840634,
+        "mf": "C17H20N2O4",
+        "smiles": "CC(C)(C)OC(=O)N[C@@H](CC1=CC2=CC=CC=C2N=C1)C(=O)O",
+        "mw": 316.35,
+        "source": "pubchem"
+    },
+    {
+        "cid": 14840633,
+        "mf": "C17H20N2O4",
+        "smiles": "CC(C)(C)OC(=O)N[C@H](CC1=CC2=CC=CC=C2N=C1)C(=O)O",
+        "mw": 316.35,
+        "source": "pubchem"
+    },
+    {
+        "cid": 9653239,
+        "mf": "C17H13N3O2",
+        "smiles": "C1=CC=C(C(=C1)C(=O)N/N=C/C2=CC=CC3=C2N=CC=C3)O",
+        "mw": 291.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135441757,
+        "mf": "C9H7NO",
+        "smiles": "C1=CC2=C(C=CC=N2)C(=C1)O",
+        "mw": 145.16,
+        "source": "pubchem"
+    },
+    {
+        "cid": 22279301,
+        "mf": "C13H11BrF3NO",
+        "smiles": "CC(C)OC1=NC2=C(C=C(C=C2)Br)C(=C1)C(F)(F)F",
+        "mw": 334.13,
+        "source": "pubchem"
+    },
+    {
+        "cid": 15538226,
+        "mf": "C18H25N5",
+        "smiles": "CCCCC1=NC2=C(N1CCCCN)C3=CC=CC=C3N=C2N",
+        "mw": 311.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135413533,
+        "mf": "C20H19N3O2",
+        "smiles": "CN(C)CCNC1=NC2=C(C=CC(=C2)O)C3=C1C(=O)C4=CC=CC=C43",
+        "mw": 333.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 45119696,
+        "mf": "C13H9NO5",
+        "smiles": "CN1C2=C(C(=O)C=C(C2=O)OC)C(=O)C3=C1OC=C3",
+        "mw": 259.209,
+        "source": "pubchem"
+    },
+    {
+        "cid": 58765320,
+        "mf": "C10H6F3NO2",
+        "smiles": "C1=CC2=C(C=CC(=O)N2)C=C1OC(F)(F)F",
+        "mw": 229.15,
+        "source": "pubchem"
+    },
+    {
+        "cid": 57355260,
+        "mf": "C11H11N3OS",
+        "smiles": "C1=CC=C2C(=C1)C(=CC=N2)SCC(=O)NN",
+        "mw": 233.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 58368003,
+        "mf": "C22H24BNO3",
+        "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC=C(C=C2)OCC3=NC4=CC=CC=C4C=C3",
+        "mw": 361.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135611162,
+        "mf": "C24H29FN6O5",
+        "smiles": "CC(C(=O)O)O.CN1CCN(CC1)C2=CC3=C(C=C2)N=C(N3)C4=C(C5=C(C=CC=C5F)NC4=O)N.O",
+        "mw": 500.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 66570818,
+        "mf": "C18H25FN2O2",
+        "smiles": "CC(C)(C)OC(=O)N1CCC2(CC1)CC3=C(C=C(C=C3)F)NC2",
+        "mw": 320.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 69257894,
+        "mf": "C16H8BrClFN3",
+        "smiles": "C1=CC(=C(C=C1NC2=C3C=C(C=CC3=NC=C2C#N)Br)Cl)F",
+        "mw": 376.61,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135527160,
+        "mf": "C20H16N4O",
+        "smiles": "CC1=CC(=C(C2=C1C=CC=N2)O)/C=N/NC3=NC4=CC=CC=C4C=C3",
+        "mw": 328.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 135764833,
+        "mf": "C20H12NNaO6S",
+        "smiles": "C1=CC=C(C(=C1)C2=NC3=C(C4=C(C=C3)C=C(C=C4)S(=O)(=O)[O-])C(=C2)C(=O)O)O.[Na+]",
+        "mw": 417.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 141681574,
+        "mf": "C63H38F6N4S2",
+        "smiles": "CC1=C(C=C(S1)C2=CC(=CC(=C2)C3=CC4=CC=CC=C4N=C3)C5=CC6=CC=CC=C6N=C5)C7=C(C(C(C7(F)F)(F)F)(F)F)C8=C(SC(=C8)C9=CC(=CC(=C9)C1=CC2=CC=CC=C2N=C1)C1=CC2=CC=CC=C2N=C1)C",
+        "mw": 1029.099,
+        "source": "pubchem"
+    },
+    {
+        "cid": 71219,
+        "mf": "C22H24N2",
+        "smiles": "C1CNCCC1CCC2=CC(=NC3=CC=CC=C32)C4=CC=CC=C4",
+        "mw": 316.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 137221140,
+        "mf": "C41H27Cl3N2O4",
+        "smiles": "C1=CC=C2C(=C1)C=CC3=C2C=CC(=CC=CC4=[N+](C5=C(C=C4)C6=CC=CC=C6C=C5)C7=CC=CC=C7Cl)N3C8=CC=CC=C8Cl.[O-]Cl(=O)(=O)=O",
+        "mw": 718.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 654639,
+        "mf": "C26H29N7O3",
+        "smiles": "CC(C)(C)N1C(=NN=N1)C(C2=CC3=CC4=C(C=C3NC2=O)OCO4)N5CCN(CC5)C6=CC=CC=C6",
+        "mw": 487.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 655331,
+        "mf": "C14H15NO",
+        "smiles": "CC1CC2=C(C3=CC=CC(=C3N=C2O1)C)C",
+        "mw": 213.27,
+        "source": "pubchem"
+    },
+    {
+        "cid": 653918,
+        "mf": "C22H23N3O3S",
+        "smiles": "COCCN1C(=O)C2=CC=CC=C2N=C1SCC(=O)N3CCCC4=CC=CC=C43",
+        "mw": 409.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 150368,
+        "mf": "C11H9N3",
+        "smiles": "CC1=NC2=C(N1)C=CC3=C2C=CC=N3",
+        "mw": 183.21,
+        "source": "pubchem"
+    },
+    {
+        "cid": 654270,
+        "mf": "C16H22N2O2",
+        "smiles": "C1CC(OC1)CNCC(=O)N2CCCC3=CC=CC=C32",
+        "mw": 274.36,
+        "source": "pubchem"
+    },
+    {
+        "cid": 654330,
+        "mf": "C16H15N3O",
+        "smiles": "CC1=C(N=CC=C1)NCC2=C3C=CC=NC3=C(C=C2)O",
+        "mw": 265.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1212350,
+        "mf": "C22H23N3O3S3",
+        "smiles": "CC1=CC2=C(C=C1)N(C(C3=C2C(=NC4=CC=C(C=C4)S(=O)(=O)NC(=O)C)SS3)(C)C)C",
+        "mw": 473.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1212358,
+        "mf": "C20H20N2OS2",
+        "smiles": "CC1=CC=CC=C1N2C(=S)C3=C(S2)C(NC4=C3C=CC(=C4)OC)(C)C",
+        "mw": 368.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 661589,
+        "mf": "C15H16N2O3S",
+        "smiles": "CC(C)OC(=O)C1=C(C2=CC3=C(CCCC3=O)N=C2S1)N",
+        "mw": 304.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1279859,
+        "mf": "C25H27N3O4S",
+        "smiles": "CC1(CC2=C(C(=O)C1)C(=C3C(=C(SC3=N2)C(=O)N4CCOCC4)N)C5=CC=C(C=C5)OC)C",
+        "mw": 465.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 4618121,
+        "mf": "C38H31Cl2N5O2",
+        "smiles": "C1CN(CCN1CCNC(=O)C2=CC(=NC3=CC=CC=C32)C4=CC=C(C=C4)Cl)C(=O)C5=CC(=NC6=CC=CC=C65)C7=CC=C(C=C7)Cl",
+        "mw": 660.6,
+        "source": "pubchem"
+    },
+    {
+        "cid": 665268,
+        "mf": "C19H17N5O",
+        "smiles": "CCN1C2=NC3=C(C=CC=C3C=C2C(=N1)NC(=O)C4=CC=CC=N4)C",
+        "mw": 331.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 1099157,
+        "mf": "C24H26N4O",
+        "smiles": "C1CCN(CC1)CC(=O)NC2=C3CCN(C3=NC4=CC=CC=C42)C5=CC=CC=C5",
+        "mw": 386.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 659903,
+        "mf": "C17H14N2O2S",
+        "smiles": "C1CN(C2=CC=CC=C21)S(=O)(=O)C3=CC=CC4=C3N=CC=C4",
+        "mw": 310.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 661303,
+        "mf": "C16H19BrN2O",
+        "smiles": "CC1=C(C(=O)C2=C(N1)C=CC(=C2)Br)CN3CCCCC3",
+        "mw": 335.24,
+        "source": "pubchem"
+    },
+    {
+        "cid": 144957,
+        "mf": "C12H11N5",
+        "smiles": "CN(C)C1=NC2=C(C=NC3=CC=CC=C32)N=N1",
+        "mw": 225.25,
+        "source": "pubchem"
+    },
+    {
+        "cid": 763584,
+        "mf": "C18H13NO2",
+        "smiles": "C1OC2=C(O1)C=C(C=C2)/C=C/C3=CC=NC4=CC=CC=C34",
+        "mw": 275.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 6437870,
+        "mf": "C19H29NO",
+        "smiles": "C#C/C=C\\\\C[C@H]1CCC[C@H]2[C@@H]1CC[C@H]3N2[C@H](CC3)CCO",
+        "mw": 287.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3850620,
+        "mf": "C16H17NO4",
+        "smiles": "CCOC(=O)C1C2CC=CC2C3=C(N1)C=CC(=C3)C(=O)O",
+        "mw": 287.31,
+        "source": "pubchem"
+    },
+    {
+        "cid": 665657,
+        "mf": "C17H20N4O",
+        "smiles": "CC1=CC2=NC3=C(C=C2C=C1)C(=NN3C)NC(=O)CC(C)C",
+        "mw": 296.37,
+        "source": "pubchem"
+    },
+    {
+        "cid": 147581,
+        "mf": "C12H9NO4",
+        "smiles": "CC(=O)C1=CNC2=CC3=C(C=C2C1=O)OCO3",
+        "mw": 231.2,
+        "source": "pubchem"
+    },
+    {
+        "cid": 587390,
+        "mf": "C19H14ClNOS3",
+        "smiles": "CC1(C2=C(C3=CC=CC=C3N1C(=O)C4=CC=CC=C4Cl)C(=S)SS2)C",
+        "mw": 404.0,
+        "source": "pubchem"
+    },
+    {
+        "cid": 864876,
+        "mf": "C15H18N2O",
+        "smiles": "C1CCN(CC1)CC2=CC(=O)NC3=CC=CC=C32",
+        "mw": 242.32,
+        "source": "pubchem"
+    },
+    {
+        "cid": 865236,
+        "mf": "C11H10N4",
+        "smiles": "CC1=CC2=CC3=C(NN=C3N=C2C=C1)N",
+        "mw": 198.22,
+        "source": "pubchem"
+    },
+    {
+        "cid": 864645,
+        "mf": "C18H18N2O3",
+        "smiles": "COC1=CC=C(C=C1)NCC2=CC3=C(C=C(C=C3)OC)NC2=O",
+        "mw": 310.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 864877,
+        "mf": "C14H16N2O2",
+        "smiles": "C1COCCN1CC2=CC(=O)NC3=CC=CC=C32",
+        "mw": 244.29,
+        "source": "pubchem"
+    },
+    {
+        "cid": 666463,
+        "mf": "C21H23N3O3",
+        "smiles": "CCC(C)N1C(=O)C2(CC3=C(C=CC4=CC=CC=C34)N(C2)C)C(=O)NC1=O",
+        "mw": 365.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 663834,
+        "mf": "C19H17N5O",
+        "smiles": "CCN1C2=C(C=C3C=CC(=CC3=N2)C)C(=N1)NC(=O)C4=CC=NC=C4",
+        "mw": 331.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 148763,
+        "mf": "C20H13NO",
+        "smiles": "COC1=CC2=CC3=C(C4=CC=CC5=C4C3=CC=C5)N=C2C=C1",
+        "mw": 283.3,
+        "source": "pubchem"
+    },
+    {
+        "cid": 666058,
+        "mf": "C24H27N3O4",
+        "smiles": "CC1(CC2=C(C(C3=C(N2)N(C(=O)N(C3=O)C)C)C4=CC=CC=C4OCC=C)C(=O)C1)C",
+        "mw": 421.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 3103757,
+        "mf": "C19H16Cl2N2S2",
+        "smiles": "CC1=C2C(=CC=C1)C3=C(C(N2)(C)C)SSC3=NC4=CC(=C(C=C4)Cl)Cl",
+        "mw": 407.4,
+        "source": "pubchem"
+    },
+    {
+        "cid": 677604,
+        "mf": "C14H13NOS3",
+        "smiles": "CC(=O)N1C2=CC=CC=C2C3=C(C1(C)C)SSC3=S",
+        "mw": 307.5,
+        "source": "pubchem"
+    },
+    {
+        "cid": 152277,
+        "mf": "C13H14N4",
+        "smiles": "CCN1C2=C(C3=C(C=C2C)N=CC=C3)N=C1N",
+        "mw": 226.28,
+        "source": "pubchem"
+    }
+]
